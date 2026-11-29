@@ -1,0 +1,2013 @@
+{
+  "mtime": 1795973308.1963177,
+  "aspectRatio": 0.71,
+  "slides": [
+    {
+      "index": 1,
+      "image": "/slides/iot_iot_iot_syllabus_pdf/slide_001.webp",
+      "thumb": "/slides/iot_iot_iot_syllabus_pdf/thumb_001.webp",
+      "text": "Data Management, Cloud Integration and Analytics\r\n(EC5MM_CX1)\r\nTeaching Scheme\r\nCourse Code Course Name Contact Hours Credits\r\nEC5MM_CX1 Data Management, Cloud \r\nIntegration and Analytics 03 03\r\nExamination and Evaluation Scheme\r\nISE\r\nESE\r\nTotal Marks CA MSE\r\nMarks Duration Marks Duration \r\n(Hrs.) Marks Duration \r\n(Hrs.)\r\n20 Continuous 20 1 60 2.5 100\r\nCourse Objectives\r\nS. No. Objectives\r\n1\r\nUnderstand the principles of IoT data generation, acquisition, preprocessing, \r\nrepresentation, and management.\r\n2\r\nExplain database technologies, data storage systems, and big data processing \r\nframeworks used for managing IoT data.\r\n3\r\nUnderstand cloud computing concepts and IoT cloud integration using modern \r\ncloud platforms and services.\r\n4\r\nApply statistical analysis and basic machine learning techniques to analyze IoT \r\ndata and support data-driven decision making.\r\n5\r\nDevelop an understanding of real-time IoT data processing, visualization techniques \r\nfor intelligent systems.\r\nCourse Outcomes \r\nThe student will be able to:\r\nCO1 Explain the characteristics, acquisition, preprocessing, representation, and \r\nmanagement of IoT data.\r\nCO2 Analyze and compare database technologies, distributed storage systems, and big \r\ndata frameworks for IoT applications.\r\nCO3 Describe cloud computing architectures and integrate IoT devices with cloud\ufffebased platforms and services.\r\nCO4 Apply statistical analysis and basic machine learning techniques to extract \r\nmeaningful insights from IoT data.\r\nCO5 Demonstrate the use of real-time data processing and visualization tools to support \r\nmonitoring and decision-making in IoT applications.",
+      "width": 1191,
+      "height": 1684,
+      "rects": [
+        {
+          "l": 22.25,
+          "t": 11.16,
+          "w": 61.3,
+          "h": 1.71,
+          "text": "Data Management, Cloud Integration and Analytics"
+        },
+        {
+          "l": 43.66,
+          "t": 13.34,
+          "w": 0.75,
+          "h": 1.68,
+          "text": "("
+        },
+        {
+          "l": 44.53,
+          "t": 13.34,
+          "w": 3.57,
+          "h": 1.33,
+          "text": "EC"
+        },
+        {
+          "l": 48.38,
+          "t": 13.37,
+          "w": 1.15,
+          "h": 1.3,
+          "text": "5"
+        },
+        {
+          "l": 49.73,
+          "t": 13.37,
+          "w": 5.01,
+          "h": 1.27,
+          "text": "MM"
+        },
+        {
+          "l": 54.82,
+          "t": 13.34,
+          "w": 3.2,
+          "h": 1.71,
+          "text": "_C"
+        },
+        {
+          "l": 58.22,
+          "t": 13.34,
+          "w": 3.09,
+          "h": 1.3,
+          "text": "X1"
+        },
+        {
+          "l": 61.6,
+          "t": 13.34,
+          "w": 0.75,
+          "h": 1.68,
+          "text": ")"
+        },
+        {
+          "l": 12.17,
+          "t": 17.72,
+          "w": 14.93,
+          "h": 1.29,
+          "text": "Teaching Scheme"
+        },
+        {
+          "l": 18.1,
+          "t": 20.13,
+          "w": 11.0,
+          "h": 1.0,
+          "text": "Course Code "
+        },
+        {
+          "l": 38.79,
+          "t": 20.13,
+          "w": 11.55,
+          "h": 1.0,
+          "text": "Course Name "
+        },
+        {
+          "l": 57.1,
+          "t": 20.13,
+          "w": 12.54,
+          "h": 1.0,
+          "text": "Contact Hours "
+        },
+        {
+          "l": 75.2,
+          "t": 20.13,
+          "w": 6.22,
+          "h": 1.0,
+          "text": "Credits"
+        },
+        {
+          "l": 18.14,
+          "t": 23.15,
+          "w": 2.26,
+          "h": 0.92,
+          "text": "EC"
+        },
+        {
+          "l": 20.55,
+          "t": 23.17,
+          "w": 0.72,
+          "h": 0.9,
+          "text": "5"
+        },
+        {
+          "l": 21.42,
+          "t": 23.15,
+          "w": 7.46,
+          "h": 1.18,
+          "text": "MM_CX1 "
+        },
+        {
+          "l": 35.05,
+          "t": 22.37,
+          "w": 19.47,
+          "h": 1.21,
+          "text": "Data Management, Cloud "
+        },
+        {
+          "l": 35.21,
+          "t": 23.87,
+          "w": 18.68,
+          "h": 1.21,
+          "text": "Integration and Analytics "
+        },
+        {
+          "l": 62.43,
+          "t": 23.11,
+          "w": 0.86,
+          "h": 0.99,
+          "text": "0"
+        },
+        {
+          "l": 63.45,
+          "t": 23.11,
+          "w": 0.76,
+          "h": 0.99,
+          "text": "3 "
+        },
+        {
+          "l": 77.37,
+          "t": 23.11,
+          "w": 0.86,
+          "h": 0.99,
+          "text": "0"
+        },
+        {
+          "l": 78.39,
+          "t": 23.11,
+          "w": 0.76,
+          "h": 0.99,
+          "text": "3"
+        },
+        {
+          "l": 12.14,
+          "t": 27.5,
+          "w": 31.77,
+          "h": 1.0,
+          "text": "Examination and Evaluation Scheme"
+        },
+        {
+          "l": 31.23,
+          "t": 30.02,
+          "w": 3.13,
+          "h": 1.0,
+          "text": "ISE"
+        },
+        {
+          "l": 62.52,
+          "t": 31.1,
+          "w": 3.69,
+          "h": 1.0,
+          "text": "ESE"
+        },
+        {
+          "l": 76.24,
+          "t": 33.03,
+          "w": 10.66,
+          "h": 0.98,
+          "text": "Total Marks "
+        },
+        {
+          "l": 21.05,
+          "t": 32.17,
+          "w": 2.8,
+          "h": 1.0,
+          "text": "CA "
+        },
+        {
+          "l": 41.19,
+          "t": 32.17,
+          "w": 4.24,
+          "h": 1.0,
+          "text": "MSE"
+        },
+        {
+          "l": 13.83,
+          "t": 35.17,
+          "w": 5.59,
+          "h": 0.98,
+          "text": "Marks "
+        },
+        {
+          "l": 23.27,
+          "t": 35.14,
+          "w": 7.74,
+          "h": 1.0,
+          "text": "Duration "
+        },
+        {
+          "l": 33.89,
+          "t": 35.17,
+          "w": 5.59,
+          "h": 0.98,
+          "text": "Marks "
+        },
+        {
+          "l": 43.21,
+          "t": 34.2,
+          "w": 8.32,
+          "h": 1.0,
+          "text": "Duration "
+        },
+        {
+          "l": 44.64,
+          "t": 36.1,
+          "w": 4.92,
+          "h": 1.26,
+          "text": "(Hrs.) "
+        },
+        {
+          "l": 54.86,
+          "t": 35.17,
+          "w": 5.59,
+          "h": 0.98,
+          "text": "Marks "
+        },
+        {
+          "l": 64.42,
+          "t": 34.2,
+          "w": 8.32,
+          "h": 1.0,
+          "text": "Duration "
+        },
+        {
+          "l": 65.85,
+          "t": 36.1,
+          "w": 4.92,
+          "h": 1.26,
+          "text": "(Hrs.)"
+        },
+        {
+          "l": 15.69,
+          "t": 38.04,
+          "w": 1.9,
+          "h": 0.99,
+          "text": "20 "
+        },
+        {
+          "l": 22.59,
+          "t": 38.01,
+          "w": 9.16,
+          "h": 1.02,
+          "text": "Continuous "
+        },
+        {
+          "l": 35.73,
+          "t": 38.04,
+          "w": 1.9,
+          "h": 0.99,
+          "text": "20 "
+        },
+        {
+          "l": 46.85,
+          "t": 38.04,
+          "w": 0.53,
+          "h": 0.98,
+          "text": "1 "
+        },
+        {
+          "l": 56.74,
+          "t": 38.04,
+          "w": 1.86,
+          "h": 0.99,
+          "text": "60 "
+        },
+        {
+          "l": 67.1,
+          "t": 38.04,
+          "w": 0.88,
+          "h": 0.98,
+          "text": "2"
+        },
+        {
+          "l": 68.21,
+          "t": 38.06,
+          "w": 1.24,
+          "h": 0.98,
+          "text": ".5 "
+        },
+        {
+          "l": 80.3,
+          "t": 38.04,
+          "w": 2.72,
+          "h": 0.99,
+          "text": "100"
+        },
+        {
+          "l": 12.18,
+          "t": 41.4,
+          "w": 15.57,
+          "h": 1.29,
+          "text": "Course Objectives"
+        },
+        {
+          "l": 13.03,
+          "t": 43.82,
+          "w": 4.91,
+          "h": 1.0,
+          "text": "S. No. "
+        },
+        {
+          "l": 49.09,
+          "t": 43.82,
+          "w": 8.9,
+          "h": 1.29,
+          "text": "Objectives"
+        },
+        {
+          "l": 15.2,
+          "t": 46.7,
+          "w": 0.53,
+          "h": 0.98,
+          "text": "1"
+        },
+        {
+          "l": 19.95,
+          "t": 45.74,
+          "w": 67.68,
+          "h": 1.31,
+          "text": "Understand the principles of IoT data generation, acquisition, preprocessing, "
+        },
+        {
+          "l": 19.95,
+          "t": 47.62,
+          "w": 26.47,
+          "h": 1.31,
+          "text": "representation, and management."
+        },
+        {
+          "l": 15.0,
+          "t": 50.54,
+          "w": 0.88,
+          "h": 0.98,
+          "text": "2"
+        },
+        {
+          "l": 19.98,
+          "t": 49.57,
+          "w": 67.66,
+          "h": 1.31,
+          "text": "Explain database technologies, data storage systems, and big data processing "
+        },
+        {
+          "l": 20.02,
+          "t": 51.46,
+          "w": 32.63,
+          "h": 1.31,
+          "text": "frameworks used for managing IoT data."
+        },
+        {
+          "l": 15.04,
+          "t": 54.12,
+          "w": 0.76,
+          "h": 0.99,
+          "text": "3"
+        },
+        {
+          "l": 19.95,
+          "t": 53.39,
+          "w": 63.97,
+          "h": 1.31,
+          "text": "Understand cloud computing concepts and IoT cloud integration using modern "
+        },
+        {
+          "l": 20.01,
+          "t": 55.03,
+          "w": 23.39,
+          "h": 1.31,
+          "text": "cloud platforms and services."
+        },
+        {
+          "l": 14.99,
+          "t": 57.45,
+          "w": 0.91,
+          "h": 0.98,
+          "text": "4"
+        },
+        {
+          "l": 19.95,
+          "t": 56.73,
+          "w": 64.35,
+          "h": 1.31,
+          "text": "Apply statistical analysis and basic machine learning techniques to analyze IoT "
+        },
+        {
+          "l": 20.01,
+          "t": 58.37,
+          "w": 17.11,
+          "h": 1.31,
+          "text": "data and support data"
+        },
+        {
+          "l": 37.2,
+          "t": 58.99,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 37.85,
+          "t": 58.37,
+          "w": 19.22,
+          "h": 1.31,
+          "text": "driven decision making."
+        },
+        {
+          "l": 15.06,
+          "t": 61.07,
+          "w": 0.78,
+          "h": 0.97,
+          "text": "5"
+        },
+        {
+          "l": 19.97,
+          "t": 60.08,
+          "w": 7.28,
+          "h": 1.31,
+          "text": "Develop a"
+        },
+        {
+          "l": 27.25,
+          "t": 60.08,
+          "w": 19.19,
+          "h": 1.31,
+          "text": " an understanding of real"
+        },
+        {
+          "l": 46.57,
+          "t": 60.71,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 47.18,
+          "t": 60.08,
+          "w": 40.48,
+          "h": 1.31,
+          "text": "time IoT data processing, visualization techniques "
+        },
+        {
+          "l": 20.02,
+          "t": 61.96,
+          "w": 18.19,
+          "h": 1.31,
+          "text": "for intelligent systems."
+        },
+        {
+          "l": 12.18,
+          "t": 65.35,
+          "w": 15.68,
+          "h": 1.0,
+          "text": "Course Outcomes "
+        },
+        {
+          "l": 13.47,
+          "t": 67.73,
+          "w": 19.8,
+          "h": 1.02,
+          "text": "The student will be able "
+        },
+        {
+          "l": 33.29,
+          "t": 67.88,
+          "w": 1.96,
+          "h": 0.88,
+          "text": "to:"
+        },
+        {
+          "l": 14.23,
+          "t": 69.71,
+          "w": 3.49,
+          "h": 1.0,
+          "text": "CO1 "
+        },
+        {
+          "l": 20.55,
+          "t": 69.69,
+          "w": 60.09,
+          "h": 1.31,
+          "text": "Explain the characteristics, acquisition, preprocessing, representation, and "
+        },
+        {
+          "l": 20.52,
+          "t": 71.33,
+          "w": 20.04,
+          "h": 1.31,
+          "text": "management of IoT data."
+        },
+        {
+          "l": 14.23,
+          "t": 73.05,
+          "w": 3.65,
+          "h": 1.0,
+          "text": "CO2 "
+        },
+        {
+          "l": 20.52,
+          "t": 73.02,
+          "w": 66.01,
+          "h": 1.31,
+          "text": "Analyze and compare database technologies, distributed storage systems, and big "
+        },
+        {
+          "l": 20.57,
+          "t": 74.66,
+          "w": 30.24,
+          "h": 1.31,
+          "text": "data frameworks for IoT applications."
+        },
+        {
+          "l": 14.23,
+          "t": 76.38,
+          "w": 3.57,
+          "h": 1.0,
+          "text": "CO3 "
+        },
+        {
+          "l": 20.54,
+          "t": 76.36,
+          "w": 7.61,
+          "h": 1.02,
+          "text": "Describe "
+        },
+        {
+          "l": 28.59,
+          "t": 76.36,
+          "w": 57.31,
+          "h": 1.31,
+          "text": "cloud computing architectures and integrate IoT devices with cloud"
+        },
+        {
+          "l": 86.03,
+          "t": 76.99,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "\u0002"
+        },
+        {
+          "l": 20.5,
+          "t": 78.24,
+          "w": 23.58,
+          "h": 1.31,
+          "text": "based platforms and services."
+        },
+        {
+          "l": 14.23,
+          "t": 80.22,
+          "w": 3.67,
+          "h": 1.0,
+          "text": "CO4 "
+        },
+        {
+          "l": 20.52,
+          "t": 80.19,
+          "w": 66.55,
+          "h": 1.31,
+          "text": "Apply statistical analysis and basic machine learning techniques to extract "
+        },
+        {
+          "l": 20.52,
+          "t": 82.08,
+          "w": 27.94,
+          "h": 1.31,
+          "text": "meaningful insights from IoT data."
+        },
+        {
+          "l": 14.23,
+          "t": 84.04,
+          "w": 3.61,
+          "h": 1.0,
+          "text": "CO5 "
+        },
+        {
+          "l": 20.54,
+          "t": 84.01,
+          "w": 21.86,
+          "h": 1.02,
+          "text": "Demonstrate the use of real"
+        },
+        {
+          "l": 42.54,
+          "t": 84.64,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 43.14,
+          "t": 84.01,
+          "w": 43.94,
+          "h": 1.31,
+          "text": "time data processing and visualization tools to support "
+        },
+        {
+          "l": 20.52,
+          "t": 85.91,
+          "w": 19.56,
+          "h": 1.31,
+          "text": "monitoring and decision"
+        },
+        {
+          "l": 40.18,
+          "t": 86.54,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 40.78,
+          "t": 85.91,
+          "w": 22.09,
+          "h": 1.31,
+          "text": "making in IoT applications."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "image": "/slides/iot_iot_iot_syllabus_pdf/slide_002.webp",
+      "thumb": "/slides/iot_iot_iot_syllabus_pdf/thumb_002.webp",
+      "text": "Course Contents\r\nModule Unit Detailed Contents Hours\r\nPrerequisites: \r\nFundamentals of IoT, Basic concepts of DBMS, Probability and \r\nstatistics\r\n1.0 IoT Data Generation, Acquisition and Management 8\r\n1.1 IoT Data Generation and Characteristics: Introduction to IoT data \r\nand its lifecycle; Characteristics of IoT data- Volume, Velocity, \r\nVariety, Veracity; IoT data sources: Sensors, Actuators, RFID, \r\nEmbedded Systems and Smart Devices; Types of IoT data\ufffeStructured, Semi-structured, Unstructured, Streaming and Time\ufffeseries.\r\n1.2 IoT Data Acquisition and Pre-processing: IoT data acquisition \r\narchitecture; Device communication; IoT gateways; Edge, Fog \r\nand Cloud data flow; Data cleaning, filtering, validation and \r\naggregation; Data transformation, compression and data quality \r\n(Accuracy, Completeness and Consistency).\r\n1.3 IoT Data Representation and Management: JSON and XML data \r\nformats; Data storage formats and repositories ; Challenges in IoT \r\ndata management; Overview of IoT data processing architecture.\r\n2.0 Database Technologies and Big Data Processing 8\r\n2.1\r\nDatabase Fundamentals: Database concepts and architecture; \r\nRelational Database Management Systems (RDBMS) ; Tables, \r\nAttributes, Primary Keys and Foreign Keys; ACID properties.\r\n2.2\r\nIoT Database Technologies: SQL and NoSQL databases; Key\ufffevalue, Document, Column-family and Graph databases; Time\ufffeseries databases; Distributed databases and CAP theorem.\r\n2.3\r\nIoT Data Storage and Big Data Processing: Data warehouse and \r\nData lake; Distributed storage systems; Introduction to Big Data; \r\nHadoop ecosystem, HDFS and MapReduce.\r\n3.0 Cloud Computing and IoT Cloud Integration 8\r\n3.1\r\nCloud Computing Fundamentals: Characteristics of cloud \r\ncomputing; Cloud service models: IaaS, PaaS and SaaS ; Public, \r\nPrivate and Hybrid deployment models.\r\n3.2\r\nCloud Infrastructure and IoT Integration: Virtualization, Resource \r\nmanagement, Scalability and elasticity, Device-to-cloud \r\ncommunication, IoT gateways and data ingestion services.\r\n3.3\r\nIoT Cloud Platforms: Cloud-based IoT architecture; AWS IoT \r\narchitecture, Microsoft Azure IoT architecture, Google Cloud \r\nIoT architecture; Comparison of IoT cloud platforms.\r\n4.0 IoT Analytics and Machine Learning 8\r\n4.1 Fundamentals of IoT Analytics: Analytics pipeline; Data-driven",
+      "width": 1191,
+      "height": 1684,
+      "rects": [
+        {
+          "l": 12.18,
+          "t": 8.9,
+          "w": 14.22,
+          "h": 1.0,
+          "text": "Course Contents"
+        },
+        {
+          "l": 12.4,
+          "t": 11.9,
+          "w": 6.52,
+          "h": 0.98,
+          "text": "Module "
+        },
+        {
+          "l": 21.56,
+          "t": 11.88,
+          "w": 3.75,
+          "h": 1.0,
+          "text": "Unit "
+        },
+        {
+          "l": 46.09,
+          "t": 11.88,
+          "w": 15.28,
+          "h": 1.0,
+          "text": "Detailed Contents "
+        },
+        {
+          "l": 82.68,
+          "t": 11.9,
+          "w": 5.27,
+          "h": 0.98,
+          "text": "Hours"
+        },
+        {
+          "l": 21.4,
+          "t": 14.4,
+          "w": 12.42,
+          "h": 1.28,
+          "text": "Prerequisites: "
+        },
+        {
+          "l": 21.38,
+          "t": 16.32,
+          "w": 52.18,
+          "h": 1.31,
+          "text": "Fundamentals of IoT, Basic concepts of DBMS, Probability and "
+        },
+        {
+          "l": 21.45,
+          "t": 18.2,
+          "w": 6.78,
+          "h": 1.02,
+          "text": "statistics"
+        },
+        {
+          "l": 14.55,
+          "t": 20.18,
+          "w": 0.72,
+          "h": 0.98,
+          "text": "1"
+        },
+        {
+          "l": 15.51,
+          "t": 20.18,
+          "w": 1.35,
+          "h": 1.0,
+          "text": ".0 "
+        },
+        {
+          "l": 21.39,
+          "t": 20.2,
+          "w": 3.57,
+          "h": 0.98,
+          "text": "IoT "
+        },
+        {
+          "l": 24.98,
+          "t": 20.17,
+          "w": 40.62,
+          "h": 1.29,
+          "text": "Data Generation, Acquisition and Management "
+        },
+        {
+          "l": 84.89,
+          "t": 20.18,
+          "w": 0.87,
+          "h": 0.99,
+          "text": "8"
+        },
+        {
+          "l": 22.43,
+          "t": 22.11,
+          "w": 2.04,
+          "h": 1.0,
+          "text": "1.1 "
+        },
+        {
+          "l": 27.41,
+          "t": 22.09,
+          "w": 53.31,
+          "h": 1.02,
+          "text": "IoT Data Generation and Characteristics: Introduction to IoT data "
+        },
+        {
+          "l": 27.43,
+          "t": 23.98,
+          "w": 36.81,
+          "h": 1.31,
+          "text": "and its lifecycle; Characteristics of IoT data"
+        },
+        {
+          "l": 64.36,
+          "t": 24.61,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "- "
+        },
+        {
+          "l": 65.68,
+          "t": 23.98,
+          "w": 15.05,
+          "h": 1.31,
+          "text": "Volume, Velocity, "
+        },
+        {
+          "l": 27.37,
+          "t": 25.87,
+          "w": 53.33,
+          "h": 1.31,
+          "text": "Variety, Veracity; IoT data sources: Sensors, Actuators, RFID, "
+        },
+        {
+          "l": 27.4,
+          "t": 27.75,
+          "w": 52.14,
+          "h": 1.31,
+          "text": "Embedded Systems and Smart Devices; Types of IoT data"
+        },
+        {
+          "l": 79.66,
+          "t": 28.37,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "\u0002"
+        },
+        {
+          "l": 27.48,
+          "t": 29.63,
+          "w": 13.56,
+          "h": 1.24,
+          "text": "Structured, Semi"
+        },
+        {
+          "l": 41.19,
+          "t": 30.25,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 41.87,
+          "t": 29.63,
+          "w": 37.63,
+          "h": 1.31,
+          "text": "structured, Unstructured, Streaming and Time"
+        },
+        {
+          "l": 79.66,
+          "t": 30.25,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "\u0002"
+        },
+        {
+          "l": 27.46,
+          "t": 31.51,
+          "w": 4.84,
+          "h": 1.02,
+          "text": "series."
+        },
+        {
+          "l": 22.43,
+          "t": 33.49,
+          "w": 2.2,
+          "h": 1.0,
+          "text": "1.2 "
+        },
+        {
+          "l": 27.41,
+          "t": 33.47,
+          "w": 25.09,
+          "h": 1.31,
+          "text": "IoT Data Acquisition and Pre"
+        },
+        {
+          "l": 52.64,
+          "t": 34.09,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 53.22,
+          "t": 33.47,
+          "w": 27.5,
+          "h": 1.31,
+          "text": "processing: IoT data acquisition "
+        },
+        {
+          "l": 27.43,
+          "t": 35.35,
+          "w": 53.28,
+          "h": 1.31,
+          "text": "architecture; Device communication; IoT gateways; Edge, Fog "
+        },
+        {
+          "l": 27.43,
+          "t": 37.23,
+          "w": 53.28,
+          "h": 1.31,
+          "text": "and Cloud data flow; Data cleaning, filtering, validation and "
+        },
+        {
+          "l": 27.43,
+          "t": 39.13,
+          "w": 53.28,
+          "h": 1.31,
+          "text": "aggregation; Data transformation, compression and data quality "
+        },
+        {
+          "l": 27.44,
+          "t": 41.01,
+          "w": 35.29,
+          "h": 1.31,
+          "text": "(Accuracy, Completeness and Consistency)."
+        },
+        {
+          "l": 22.43,
+          "t": 42.97,
+          "w": 2.12,
+          "h": 1.0,
+          "text": "1.3 "
+        },
+        {
+          "l": 27.41,
+          "t": 42.94,
+          "w": 53.3,
+          "h": 1.31,
+          "text": "IoT Data Representation and Management: JSON and XML data "
+        },
+        {
+          "l": 27.44,
+          "t": 44.83,
+          "w": 11.39,
+          "h": 1.24,
+          "text": "formats; Data "
+        },
+        {
+          "l": 38.89,
+          "t": 44.83,
+          "w": 41.84,
+          "h": 1.31,
+          "text": "storage formats and repositories ; Challenges in IoT "
+        },
+        {
+          "l": 27.42,
+          "t": 46.72,
+          "w": 52.0,
+          "h": 1.31,
+          "text": "data management; Overview of IoT data processing architecture."
+        },
+        {
+          "l": 14.46,
+          "t": 48.69,
+          "w": 0.86,
+          "h": 0.98,
+          "text": "2"
+        },
+        {
+          "l": 15.51,
+          "t": 48.69,
+          "w": 1.35,
+          "h": 1.0,
+          "text": ".0 "
+        },
+        {
+          "l": 21.38,
+          "t": 48.68,
+          "w": 40.82,
+          "h": 1.29,
+          "text": "Database Technologies and Big Data Processing "
+        },
+        {
+          "l": 84.89,
+          "t": 48.69,
+          "w": 0.87,
+          "h": 0.99,
+          "text": "8"
+        },
+        {
+          "l": 22.24,
+          "t": 52.52,
+          "w": 2.23,
+          "h": 1.0,
+          "text": "2.1"
+        },
+        {
+          "l": 27.39,
+          "t": 50.61,
+          "w": 53.32,
+          "h": 1.31,
+          "text": "Database Fundamentals: Database concepts and architecture; "
+        },
+        {
+          "l": 27.39,
+          "t": 52.5,
+          "w": 8.75,
+          "h": 1.02,
+          "text": "Relational "
+        },
+        {
+          "l": 36.57,
+          "t": 52.5,
+          "w": 44.15,
+          "h": 1.31,
+          "text": "Database Management Systems (RDBMS) ; Tables, "
+        },
+        {
+          "l": 27.37,
+          "t": 54.38,
+          "w": 49.82,
+          "h": 1.31,
+          "text": "Attributes, Primary Keys and Foreign Keys; ACID properties."
+        },
+        {
+          "l": 22.24,
+          "t": 58.24,
+          "w": 2.39,
+          "h": 1.0,
+          "text": "2.2"
+        },
+        {
+          "l": 27.41,
+          "t": 56.32,
+          "w": 52.11,
+          "h": 1.31,
+          "text": "IoT Database Technologies: SQL and NoSQL databases; Key"
+        },
+        {
+          "l": 79.66,
+          "t": 56.94,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "\u0002"
+        },
+        {
+          "l": 27.37,
+          "t": 58.21,
+          "w": 22.12,
+          "h": 1.24,
+          "text": "value, Document, Column"
+        },
+        {
+          "l": 49.6,
+          "t": 58.84,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 50.26,
+          "t": 58.21,
+          "w": 29.25,
+          "h": 1.31,
+          "text": "family and Graph databases; Time"
+        },
+        {
+          "l": 79.66,
+          "t": 58.84,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "\u0002"
+        },
+        {
+          "l": 27.46,
+          "t": 60.09,
+          "w": 13.76,
+          "h": 1.24,
+          "text": "series databases; "
+        },
+        {
+          "l": 41.26,
+          "t": 60.09,
+          "w": 32.47,
+          "h": 1.02,
+          "text": "Distributed databases and CAP theorem."
+        },
+        {
+          "l": 22.24,
+          "t": 63.95,
+          "w": 2.31,
+          "h": 1.0,
+          "text": "2.3"
+        },
+        {
+          "l": 27.41,
+          "t": 62.03,
+          "w": 52.06,
+          "h": 1.31,
+          "text": "IoT Data Storage and Big Data Processing: Data warehouse and "
+        },
+        {
+          "l": 27.39,
+          "t": 63.93,
+          "w": 52.87,
+          "h": 1.31,
+          "text": "Data lake; Distributed storage systems; Introduction to Big Data; "
+        },
+        {
+          "l": 27.39,
+          "t": 65.81,
+          "w": 35.39,
+          "h": 1.31,
+          "text": "Hadoop ecosystem, HDFS and MapReduce."
+        },
+        {
+          "l": 14.45,
+          "t": 67.77,
+          "w": 0.86,
+          "h": 1.0,
+          "text": "3"
+        },
+        {
+          "l": 15.51,
+          "t": 67.77,
+          "w": 1.35,
+          "h": 1.0,
+          "text": ".0 "
+        },
+        {
+          "l": 21.43,
+          "t": 67.77,
+          "w": 29.07,
+          "h": 1.29,
+          "text": "Cloud Computing and IoT Cloud "
+        },
+        {
+          "l": 50.56,
+          "t": 67.77,
+          "w": 9.63,
+          "h": 1.29,
+          "text": "Integration "
+        },
+        {
+          "l": 84.89,
+          "t": 67.78,
+          "w": 0.87,
+          "h": 0.99,
+          "text": "8"
+        },
+        {
+          "l": 22.28,
+          "t": 71.24,
+          "w": 2.19,
+          "h": 1.0,
+          "text": "3.1"
+        },
+        {
+          "l": 27.43,
+          "t": 69.7,
+          "w": 46.93,
+          "h": 1.31,
+          "text": "Cloud Computing Fundamentals: Characteristics of cloud "
+        },
+        {
+          "l": 27.43,
+          "t": 71.34,
+          "w": 52.43,
+          "h": 1.31,
+          "text": "computing; Cloud service models: IaaS, PaaS and SaaS ; Public, "
+        },
+        {
+          "l": 27.39,
+          "t": 72.98,
+          "w": 32.01,
+          "h": 1.31,
+          "text": "Private and Hybrid deployment models."
+        },
+        {
+          "l": 22.28,
+          "t": 76.59,
+          "w": 2.35,
+          "h": 1.0,
+          "text": "3.2"
+        },
+        {
+          "l": 27.43,
+          "t": 74.68,
+          "w": 45.33,
+          "h": 1.31,
+          "text": "Cloud Infrastructure and IoT Integration: Virtualization, "
+        },
+        {
+          "l": 72.77,
+          "t": 74.72,
+          "w": 7.96,
+          "h": 0.98,
+          "text": "Resource "
+        },
+        {
+          "l": 27.37,
+          "t": 76.56,
+          "w": 45.38,
+          "h": 1.31,
+          "text": "management, Scalability and elasticity, Device"
+        },
+        {
+          "l": 72.9,
+          "t": 77.19,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 73.51,
+          "t": 76.7,
+          "w": 1.48,
+          "h": 0.88,
+          "text": "to"
+        },
+        {
+          "l": 75.16,
+          "t": 77.19,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 75.82,
+          "t": 76.56,
+          "w": 4.93,
+          "h": 1.02,
+          "text": "cloud "
+        },
+        {
+          "l": 27.43,
+          "t": 78.44,
+          "w": 46.84,
+          "h": 1.31,
+          "text": "communication, IoT gateways and data ingestion services."
+        },
+        {
+          "l": 22.28,
+          "t": 82.3,
+          "w": 2.27,
+          "h": 1.0,
+          "text": "3.3"
+        },
+        {
+          "l": 27.41,
+          "t": 80.39,
+          "w": 22.58,
+          "h": 1.02,
+          "text": "IoT Cloud Platforms: Cloud"
+        },
+        {
+          "l": 50.08,
+          "t": 81.02,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 50.66,
+          "t": 80.39,
+          "w": 27.1,
+          "h": 1.24,
+          "text": "based IoT architecture; AWS IoT "
+        },
+        {
+          "l": 27.43,
+          "t": 82.28,
+          "w": 49.98,
+          "h": 1.31,
+          "text": "architecture, Microsoft Azure IoT architecture, Google Cloud "
+        },
+        {
+          "l": 27.41,
+          "t": 84.16,
+          "w": 42.86,
+          "h": 1.31,
+          "text": "IoT architecture; Comparison of IoT cloud platforms."
+        },
+        {
+          "l": 14.47,
+          "t": 86.12,
+          "w": 0.87,
+          "h": 0.98,
+          "text": "4"
+        },
+        {
+          "l": 15.51,
+          "t": 86.12,
+          "w": 1.35,
+          "h": 1.0,
+          "text": ".0 "
+        },
+        {
+          "l": 21.39,
+          "t": 86.12,
+          "w": 31.7,
+          "h": 1.29,
+          "text": "IoT Analytics and Machine Learning "
+        },
+        {
+          "l": 84.89,
+          "t": 86.13,
+          "w": 0.87,
+          "h": 0.99,
+          "text": "8"
+        },
+        {
+          "l": 22.23,
+          "t": 88.07,
+          "w": 2.24,
+          "h": 1.0,
+          "text": "4.1 "
+        },
+        {
+          "l": 27.39,
+          "t": 88.05,
+          "w": 47.01,
+          "h": 1.31,
+          "text": "Fundamentals of IoT Analytics: Analytics pipeline; Data"
+        },
+        {
+          "l": 74.52,
+          "t": 88.67,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 75.17,
+          "t": 88.05,
+          "w": 5.58,
+          "h": 1.02,
+          "text": "driven "
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "image": "/slides/iot_iot_iot_syllabus_pdf/slide_003.webp",
+      "thumb": "/slides/iot_iot_iot_syllabus_pdf/thumb_003.webp",
+      "text": "decision making; Descriptive, Predictive and Prescriptive \r\nanalytics.\r\n4.2 Statistical Analysis and Machine Learning: Data summarization; \r\nCorrelation, Regression and Trend analysis; Machine learning \r\nworkflow; Supervised learning- Classification and Regression; \r\nUnsupervised learning- Clustering; Model evaluation.\r\n4.3 IoT Analytics Applications: Smart healthcare; Smart agriculture; \r\nSmart cities; Industrial IoT applications.\r\n5.0 Real-Time Analytics and Data Visualization 7\r\n5.1 Real-Time Data Processing: Batch and Stream processing; \r\nEvent-driven architecture; Complex Event Processing (CEP); \r\nApache Kafka overview; Apache Spark Streaming overview.\r\n5.2 Data Visualization: Visualization principles; Dashboards and \r\nmonitoring systems; Visualization tools- Grafana, Power BI and \r\nTableau.\r\nTotal Hours 39\r\nSuggested Learning Resources\r\nTextbooks\r\n1. Internet of Things: Principles and Paradigms, I Ed., Rajkumar Buyya, Amir Vahid \r\nDastjerdi, Morgan Kauffman, 2016.\r\n2. Internet of Things \u2013 Architecture and Design Principles, I Ed., Kamal, R., Mcgraw Hill,\r\n2017.\r\n3. Internet of Things: A Hands-On Approach, II Ed., Arshdeep Bahga, Vijay Madisetti, \r\nUniversities Press, 2015.\r\n4. IoT Fundamentals: Networking Technologies, Protocols, and Use Cases for the Internet of \r\nThings, I Ed., David Hanes, Gonzalo Salgueiro, Patrick Grossetete, Rob Barton, Jerome \r\nHenry, Cisco Press, 2017.\r\n5. Thomas Erl, Ricardo Puttini, Zaigham Mahmood, Cloud Computing: Concepts, \r\nTechnology & Architecture, 1st Edition, Pearson India, 2014\r\nReference Books\r\n1. The Internet of Things: A Guide to the Connected World, II Ed., Samuel Greengard, The \r\nMIT Press, 2021.\r\n2. Designing the Internet of Things, I Ed., Adrian McEwen, Hakim Cassimally, Wiley, 2013.\r\n3. Big Data: Principles and Best Practices of Scalable Real-Time Data Systems, I Ed., Marz, \r\nN., Warren, J., Manning Publications, 2015.\r\n4. Data Science and Big Data Analytics: Discovering, Analyzing, Visualizing and Presenting \r\nData, I Ed., EMC Education Services, John Wiley & Sons, 2015.\r\nWeb Resources \r\n1. NPTEL course on Introduction to IoT by Prof. Sudip Misra, IIT Kharagpur\r\nhttps://archive.nptel.ac.in/courses/106/105/106105166/",
+      "width": 1191,
+      "height": 1684,
+      "rects": [
+        {
+          "l": 27.42,
+          "t": 8.93,
+          "w": 53.29,
+          "h": 1.31,
+          "text": "decision making; Descriptive, Predictive and Prescriptive "
+        },
+        {
+          "l": 27.43,
+          "t": 10.81,
+          "w": 7.44,
+          "h": 1.31,
+          "text": "analytics."
+        },
+        {
+          "l": 22.23,
+          "t": 12.79,
+          "w": 2.4,
+          "h": 1.0,
+          "text": "4.2 "
+        },
+        {
+          "l": 27.48,
+          "t": 12.77,
+          "w": 8.33,
+          "h": 1.02,
+          "text": "Statistical "
+        },
+        {
+          "l": 35.82,
+          "t": 12.77,
+          "w": 44.89,
+          "h": 1.31,
+          "text": "Analysis and Machine Learning: Data summarization; "
+        },
+        {
+          "l": 27.43,
+          "t": 14.65,
+          "w": 53.28,
+          "h": 1.31,
+          "text": "Correlation, Regression and Trend analysis; Machine learning "
+        },
+        {
+          "l": 27.37,
+          "t": 16.53,
+          "w": 25.79,
+          "h": 1.31,
+          "text": "workflow; Supervised learning"
+        },
+        {
+          "l": 53.29,
+          "t": 17.16,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "- "
+        },
+        {
+          "l": 54.89,
+          "t": 16.53,
+          "w": 25.83,
+          "h": 1.31,
+          "text": "Classification and Regression; "
+        },
+        {
+          "l": 27.37,
+          "t": 18.43,
+          "w": 18.14,
+          "h": 1.31,
+          "text": "Unsupervised learning"
+        },
+        {
+          "l": 45.63,
+          "t": 19.05,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "- "
+        },
+        {
+          "l": 46.81,
+          "t": 18.43,
+          "w": 23.92,
+          "h": 1.31,
+          "text": "Clustering; Model evaluation."
+        },
+        {
+          "l": 22.23,
+          "t": 20.39,
+          "w": 2.32,
+          "h": 1.0,
+          "text": "4.3 "
+        },
+        {
+          "l": 27.41,
+          "t": 20.36,
+          "w": 11.44,
+          "h": 1.31,
+          "text": "IoT Analytics A"
+        },
+        {
+          "l": 38.75,
+          "t": 20.36,
+          "w": 41.12,
+          "h": 1.31,
+          "text": " Applications: Smart healthcare; Smart agriculture; "
+        },
+        {
+          "l": 27.48,
+          "t": 22.25,
+          "w": 32.19,
+          "h": 1.31,
+          "text": "Smart cities; Industrial IoT applications."
+        },
+        {
+          "l": 14.48,
+          "t": 24.24,
+          "w": 0.86,
+          "h": 0.98,
+          "text": "5"
+        },
+        {
+          "l": 15.51,
+          "t": 24.22,
+          "w": 1.35,
+          "h": 1.0,
+          "text": ".0 "
+        },
+        {
+          "l": 21.39,
+          "t": 24.24,
+          "w": 3.85,
+          "h": 0.98,
+          "text": "Real"
+        },
+        {
+          "l": 25.31,
+          "t": 24.8,
+          "w": 0.57,
+          "h": 0.15,
+          "text": "-"
+        },
+        {
+          "l": 26.0,
+          "t": 24.22,
+          "w": 32.89,
+          "h": 1.29,
+          "text": "Time Analytics and Data Visualization "
+        },
+        {
+          "l": 84.89,
+          "t": 24.24,
+          "w": 0.89,
+          "h": 0.98,
+          "text": "7"
+        },
+        {
+          "l": 22.29,
+          "t": 26.16,
+          "w": 2.18,
+          "h": 1.0,
+          "text": "5.1 "
+        },
+        {
+          "l": 27.39,
+          "t": 26.14,
+          "w": 3.61,
+          "h": 1.02,
+          "text": "Real"
+        },
+        {
+          "l": 31.13,
+          "t": 26.76,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 31.78,
+          "t": 26.14,
+          "w": 43.24,
+          "h": 1.31,
+          "text": "Time Data Processing: Batch and Stream processing; "
+        },
+        {
+          "l": 27.4,
+          "t": 28.06,
+          "w": 4.65,
+          "h": 0.98,
+          "text": "Event"
+        },
+        {
+          "l": 32.14,
+          "t": 28.64,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 32.79,
+          "t": 28.02,
+          "w": 29.27,
+          "h": 1.31,
+          "text": "driven architecture; Complex Event "
+        },
+        {
+          "l": 62.11,
+          "t": 28.02,
+          "w": 15.3,
+          "h": 1.31,
+          "text": "Processing (CEP); "
+        },
+        {
+          "l": 27.37,
+          "t": 29.9,
+          "w": 48.89,
+          "h": 1.31,
+          "text": "Apache Kafka overview; Apache Spark Streaming overview."
+        },
+        {
+          "l": 22.29,
+          "t": 31.88,
+          "w": 2.34,
+          "h": 1.0,
+          "text": "5.2 "
+        },
+        {
+          "l": 27.39,
+          "t": 31.86,
+          "w": 49.46,
+          "h": 1.31,
+          "text": "Data Visualization: Visualization principles; Dashboards and "
+        },
+        {
+          "l": 27.37,
+          "t": 33.74,
+          "w": 31.83,
+          "h": 1.31,
+          "text": "monitoring systems; Visualization tools"
+        },
+        {
+          "l": 59.38,
+          "t": 34.36,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "- "
+        },
+        {
+          "l": 60.53,
+          "t": 33.74,
+          "w": 18.99,
+          "h": 1.24,
+          "text": "Grafana, Power BI and "
+        },
+        {
+          "l": 27.42,
+          "t": 35.62,
+          "w": 6.63,
+          "h": 1.02,
+          "text": "Tableau."
+        },
+        {
+          "l": 69.85,
+          "t": 37.62,
+          "w": 10.33,
+          "h": 0.98,
+          "text": "Total Hours "
+        },
+        {
+          "l": 84.35,
+          "t": 37.6,
+          "w": 1.91,
+          "h": 1.0,
+          "text": "39"
+        },
+        {
+          "l": 12.2,
+          "t": 40.96,
+          "w": 9.02,
+          "h": 1.29,
+          "text": "Suggested "
+        },
+        {
+          "l": 21.27,
+          "t": 40.96,
+          "w": 17.06,
+          "h": 1.29,
+          "text": "Learning Resources"
+        },
+        {
+          "l": 12.63,
+          "t": 43.33,
+          "w": 8.64,
+          "h": 0.98,
+          "text": "Textbooks"
+        },
+        {
+          "l": 12.33,
+          "t": 45.19,
+          "w": 1.13,
+          "h": 1.0,
+          "text": "1. "
+        },
+        {
+          "l": 15.17,
+          "t": 45.17,
+          "w": 73.17,
+          "h": 1.31,
+          "text": "Internet of Things: Principles and Paradigms, I Ed., Rajkumar Buyya, Amir Vahid "
+        },
+        {
+          "l": 15.16,
+          "t": 47.06,
+          "w": 28.81,
+          "h": 1.31,
+          "text": "Dastjerdi, Morgan Kauffman, 2016."
+        },
+        {
+          "l": 12.14,
+          "t": 48.97,
+          "w": 1.33,
+          "h": 1.0,
+          "text": "2. "
+        },
+        {
+          "l": 15.17,
+          "t": 48.95,
+          "w": 15.28,
+          "h": 1.31,
+          "text": "Internet of Things "
+        },
+        {
+          "l": 30.59,
+          "t": 49.58,
+          "w": 1.04,
+          "h": 0.06,
+          "text": "\u2013 "
+        },
+        {
+          "l": 32.28,
+          "t": 48.95,
+          "w": 55.47,
+          "h": 1.31,
+          "text": "Architecture and Design Principles, I Ed., Kamal, R., Mcgraw Hill,"
+        },
+        {
+          "l": 15.16,
+          "t": 50.85,
+          "w": 4.35,
+          "h": 1.0,
+          "text": "2017."
+        },
+        {
+          "l": 12.18,
+          "t": 52.74,
+          "w": 1.29,
+          "h": 1.0,
+          "text": "3. "
+        },
+        {
+          "l": 15.17,
+          "t": 52.71,
+          "w": 24.18,
+          "h": 1.31,
+          "text": "Internet of Things: A Hands"
+        },
+        {
+          "l": 39.52,
+          "t": 53.34,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 40.17,
+          "t": 52.71,
+          "w": 11.22,
+          "h": 1.31,
+          "text": "On Approach"
+        },
+        {
+          "l": 51.52,
+          "t": 53.57,
+          "w": 0.29,
+          "h": 0.38,
+          "text": ", "
+        },
+        {
+          "l": 52.87,
+          "t": 52.71,
+          "w": 5.95,
+          "h": 1.24,
+          "text": "II Ed., "
+        },
+        {
+          "l": 59.25,
+          "t": 52.71,
+          "w": 10.83,
+          "h": 1.31,
+          "text": "Arshdeep Ba"
+        },
+        {
+          "l": 70.09,
+          "t": 52.71,
+          "w": 1.97,
+          "h": 1.31,
+          "text": "hg"
+        },
+        {
+          "l": 72.17,
+          "t": 53.05,
+          "w": 0.82,
+          "h": 0.68,
+          "text": "a"
+        },
+        {
+          "l": 73.09,
+          "t": 53.57,
+          "w": 0.9,
+          "h": 0.38,
+          "text": ", "
+        },
+        {
+          "l": 74.42,
+          "t": 52.71,
+          "w": 12.94,
+          "h": 1.31,
+          "text": "Vijay Madisetti"
+        },
+        {
+          "l": 87.53,
+          "t": 53.57,
+          "w": 0.88,
+          "h": 0.38,
+          "text": ", "
+        },
+        {
+          "l": 15.13,
+          "t": 54.61,
+          "w": 19.88,
+          "h": 1.24,
+          "text": "Universities Press, 2015."
+        },
+        {
+          "l": 12.13,
+          "t": 56.51,
+          "w": 1.34,
+          "h": 1.0,
+          "text": "4. "
+        },
+        {
+          "l": 15.17,
+          "t": 56.49,
+          "w": 73.2,
+          "h": 1.31,
+          "text": "IoT Fundamentals: Networking Technologies, Protocols, and Use Cases for the Internet of "
+        },
+        {
+          "l": 15.18,
+          "t": 58.37,
+          "w": 73.17,
+          "h": 1.31,
+          "text": "Things, I Ed., David Hanes, Gonzalo Salgueiro, Patrick Grossetete, Rob Barton, Jerome "
+        },
+        {
+          "l": 15.16,
+          "t": 60.25,
+          "w": 20.76,
+          "h": 1.31,
+          "text": "Henry, Cisco Press, 2017."
+        },
+        {
+          "l": 12.2,
+          "t": 62.19,
+          "w": 1.27,
+          "h": 0.98,
+          "text": "5. "
+        },
+        {
+          "l": 15.18,
+          "t": 62.15,
+          "w": 73.18,
+          "h": 1.31,
+          "text": "Thomas Erl, Ricardo Puttini, Zaigham Mahmood, Cloud Computing: Concepts, "
+        },
+        {
+          "l": 15.18,
+          "t": 64.03,
+          "w": 49.0,
+          "h": 1.31,
+          "text": "Technology & Architecture, 1st Edition, Pearson India, 2014"
+        },
+        {
+          "l": 12.14,
+          "t": 67.81,
+          "w": 14.23,
+          "h": 1.0,
+          "text": "Reference Books"
+        },
+        {
+          "l": 12.33,
+          "t": 69.7,
+          "w": 1.13,
+          "h": 1.0,
+          "text": "1. "
+        },
+        {
+          "l": 15.18,
+          "t": 69.67,
+          "w": 46.53,
+          "h": 1.31,
+          "text": "The Internet of Things: A Guide to the Connected World"
+        },
+        {
+          "l": 61.84,
+          "t": 69.67,
+          "w": 6.64,
+          "h": 1.24,
+          "text": ", II Ed., "
+        },
+        {
+          "l": 68.69,
+          "t": 69.67,
+          "w": 14.97,
+          "h": 1.31,
+          "text": "Samuel Greengard"
+        },
+        {
+          "l": 83.78,
+          "t": 69.67,
+          "w": 4.62,
+          "h": 1.24,
+          "text": ", The "
+        },
+        {
+          "l": 15.16,
+          "t": 71.59,
+          "w": 13.81,
+          "h": 1.21,
+          "text": "MIT Press, 2021."
+        },
+        {
+          "l": 12.14,
+          "t": 73.72,
+          "w": 1.33,
+          "h": 1.0,
+          "text": "2. "
+        },
+        {
+          "l": 15.16,
+          "t": 73.69,
+          "w": 72.58,
+          "h": 1.31,
+          "text": "Designing the Internet of Things, I Ed., Adrian McEwen, Hakim Cassimally, Wiley, 2013."
+        },
+        {
+          "l": 12.18,
+          "t": 75.84,
+          "w": 1.29,
+          "h": 1.0,
+          "text": "3. "
+        },
+        {
+          "l": 15.16,
+          "t": 75.82,
+          "w": 45.4,
+          "h": 1.31,
+          "text": "Big Data: Principles and Best Practices of Scalable Real"
+        },
+        {
+          "l": 60.73,
+          "t": 76.44,
+          "w": 0.51,
+          "h": 0.11,
+          "text": "-"
+        },
+        {
+          "l": 61.37,
+          "t": 75.82,
+          "w": 27.01,
+          "h": 1.31,
+          "text": "Time Data Systems, I Ed., Marz, "
+        },
+        {
+          "l": 15.1,
+          "t": 77.71,
+          "w": 20.1,
+          "h": 1.31,
+          "text": "N., Warren, J., Manning "
+        },
+        {
+          "l": 35.26,
+          "t": 77.71,
+          "w": 15.34,
+          "h": 1.24,
+          "text": "Publications, 2015."
+        },
+        {
+          "l": 12.13,
+          "t": 79.86,
+          "w": 1.34,
+          "h": 1.0,
+          "text": "4. "
+        },
+        {
+          "l": 15.16,
+          "t": 79.84,
+          "w": 73.22,
+          "h": 1.31,
+          "text": "Data Science and Big Data Analytics: Discovering, Analyzing, Visualizing and Presenting "
+        },
+        {
+          "l": 15.16,
+          "t": 81.72,
+          "w": 52.24,
+          "h": 1.31,
+          "text": "Data, I Ed., EMC Education Services, John Wiley & Sons, 2015."
+        },
+        {
+          "l": 12.12,
+          "t": 85.54,
+          "w": 13.58,
+          "h": 0.98,
+          "text": "Web Resources "
+        },
+        {
+          "l": 12.33,
+          "t": 87.4,
+          "w": 1.13,
+          "h": 1.0,
+          "text": "1. "
+        },
+        {
+          "l": 15.1,
+          "t": 87.38,
+          "w": 26.12,
+          "h": 1.02,
+          "text": "NPTEL course on Introduction t"
+        },
+        {
+          "l": 41.3,
+          "t": 87.72,
+          "w": 1.44,
+          "h": 0.68,
+          "text": "o "
+        },
+        {
+          "l": 42.79,
+          "t": 87.38,
+          "w": 32.96,
+          "h": 1.31,
+          "text": "IoT by Prof. Sudip Misra, IIT Kharagpur"
+        },
+        {
+          "l": 15.13,
+          "t": 89.26,
+          "w": 44.38,
+          "h": 1.31,
+          "text": "https://archive.nptel.ac.in/courses/106/105/106105166/"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "image": "/slides/iot_iot_iot_syllabus_pdf/slide_004.webp",
+      "thumb": "/slides/iot_iot_iot_syllabus_pdf/thumb_004.webp",
+      "text": "2. NPTEL course on Cloud Computing by Prof. Soumya Kanti Ghosh, IIT Kharagpur\r\nhttps://nptel.ac.in/courses/106105167",
+      "width": 1191,
+      "height": 1684,
+      "rects": [
+        {
+          "l": 12.14,
+          "t": 8.9,
+          "w": 1.33,
+          "h": 1.0,
+          "text": "2. "
+        },
+        {
+          "l": 15.1,
+          "t": 8.87,
+          "w": 67.13,
+          "h": 1.31,
+          "text": "NPTEL course on Cloud Computing by Prof. Soumya Kanti Ghosh, IIT Kharagpur"
+        },
+        {
+          "l": 15.13,
+          "t": 11.0,
+          "w": 30.12,
+          "h": 1.31,
+          "text": "https://nptel.ac.in/courses/106105167"
+        }
+      ]
+    }
+  ]
+}
