@@ -1,5 +1,2844 @@
 {
   "mtime": 1795855775.6271753,
   "aspectRatio": 0.32,
-  "slides": []
+  "slides": [
+    {
+      "index": 1,
+      "image": "/slides/iot_iot_iot_4_iot_analytics_ml_module4_concept_tree_pdf/slide_001.webp",
+      "thumb": "/slides/iot_iot_iot_4_iot_analytics_ml_module4_concept_tree_pdf/thumb_001.webp",
+      "text": "IoT Analytics and Machine Learning: Module 4 concept tree\r\nRead left to right: umbrella term, then what sits under it, then the details.\r\n4.1 Fundamentals of IoT analytics 4.2 Statistical analysis and machine learning 4.3 IoT analytics applications\r\nModule 4\r\nIoT Analytics and\r\nMachine Learning\r\n4.1 Fundamentals of\r\nIoT Analytics\r\nWhat is IoT analytics?\r\nCollecting, processing and analyzing\r\nhigh-volume, high-velocity data\r\nfrom connected devices and\r\nsensors\r\nCore process steps\r\nCapture and clean: ingest streaming data, remove\r\nnoise, format\r\nAnalyze and apply logic: ML and streaming\r\nanalytics for real-time patterns or history\r\nProduce insights: actions, automated alerts,\r\noperational decisions\r\nWhere it is used\r\nManufacturing: optimize production,\r\nequipment health, predict\r\nmaintenance\r\nHealthcare: remote patient\r\nmonitoring, personalized care\r\nRetail: customer behavior,\r\ninventory, personalized marketing\r\nAgriculture: crop conditions,\r\nresources, yields\r\nSmart cities: planning, traffic,\r\nwaste, public safety\r\nEnergy: production, distribution,\r\nconsumption, less wastage\r\nTransportation and logistics: routes,\r\nfleets, supply chain visibility\r\nWhy it is important\r\nPracticable insights\r\nReal-time decisions\r\nPredictive maintenance\r\nEnhanced customer experience\r\nSecurity and anomaly detection\r\nScalability and flexibility\r\nRegulatory compliance\r\nInnovation and product\r\ndevelopment\r\nCost effectiveness\r\nWhat IoT analytics can do\r\nData processing and integration\r\nReal-time decision-making\r\nPredictive analytics\r\nFunctional effectiveness\r\nPredictive maintenance (anticipate\r\nfailures)\r\nCost optimization\r\nSecurity and anomaly detection\r\nCustomer insight\r\nSupply chain optimization\r\nRegulatory compliance\r\nUse cases (domain: use\r\ncase)\r\nSmart agriculture: monitoring crop\r\nconditions\r\nHealthcare: remote patient\r\nmonitoring\r\nManufacturing: quality control,\r\npredictive maintenance\r\nSmart cities: traffic management\r\nRetail: customer behavior analysis\r\nEnergy management: smart grid\r\noptimization\r\nSupply chain: inventory\r\nmanagement\r\nEnvironmental monitoring: air\r\nquality management\r\nBuilding automation: energy\r\nefficiency (HVAC)\r\nLogistics: fleet management\r\nIoT analytics tools\r\nMicrosoft Azure IoT Analytics\r\nAWS IoT Analytics\r\nIBM Watson IoT Platform\r\nGoogle Cloud IoT Core / Cloud IoT\r\nAnalytics\r\nThingSpeak (MathWorks)\r\nC3.ai\r\nPredix (GE Digital): industrial IoT\r\nUbidots\r\nParticle\r\nKaa IoT Platform (open source)\r\nKey challenges\r\nData volume and scalability\r\nData quality, integrity and noise\r\nData security and privacy\r\nData storage and retention\r\nInteroperability and device diversity\r\nReal-time processing\r\nEnergy efficiency\r\nEdge computing (latency,\r\nbandwidth, complexity)\r\nData governance and compliance\r\n(GDPR, HIPAA)\r\nExtracting insights from complex\r\ndata\r\nScalability bottlenecks: bandwidth\r\nlimits, congestion, latency\r\nTypes of IoT analytics\r\nDescriptive\r\nWhat is happening now / what happened?\r\nSummarizes historical data\r\nOutcome: real-time monitoring via dashboards\r\nCore components\r\nData aggregation (hourly averages, peaks, clusters)\r\nReal-time telemetry (live sensor metrics)\r\nThreshold alerts (e.g. temperature > 75\u00b0C)\r\nHistorical benchmarking (baseline of normal)\r\nTraditional vs IoT descriptive\r\nTraditional: relational DBs, ERP, CRM; GB-TB batch;\r\ndaily to monthly reports; static charts\r\nIoT: streaming time-series sensors; TB-PB\r\ncontinuous; real-time / sub-second; live maps,\r\ngauges, heatmaps\r\nDiagnostic\r\nWhy did it happen? Uses historical data to find\r\ncauses\r\nOutcome: root-cause analysis\r\nPredictive\r\nWhat will happen next? Forecasts using statistics\r\nand ML\r\nOutcome: forecasting and maintenance\r\nModels: regression, survival analysis, neural\r\nnetworks; remaining useful life (RUL)\r\nPrescriptive\r\nWhat action should we take? Builds on predictive\r\noutput\r\nOutcome: automation (e.g. automatic engine\r\ncut-off)\r\nUses optimization algorithms, heuristic engines,\r\nbusiness logic; closed-loop automation\r\nPredictive vs prescriptive\r\nQuestion: what is likely, and when? vs what should\r\nwe do, how to automate?\r\nInputs: historical patterns, live sensor drift vs\r\npredictive models, constraints, costs\r\nTechnologies: ML, anomaly detection vs\r\noptimization, rule engines, AI actuators\r\nOutput: risk scores, failure windows vs work orders,\r\ncommands, optimized routes\r\nReal-world deep dives\r\nWind turbines\r\nPredictive: 85% chance of bearing failure within 7\r\ndays\r\nPrescriptive: throttle speed 10%, send repair crew\r\nwith the bearing\r\nCold chain (pharma shipping)\r\nPredictive: temperature will breach vaccine limits in\r\n3 hours\r\nPrescriptive: reroute to closer hub or start auxiliary\r\ncooling\r\nInjection molding\r\nPredictive: products will drift out of tolerance in 50\r\ncycles\r\nPrescriptive: recalibrate the machine mid-operation\r\nRoles of data analysts (7)\r\nDetermining organizational goals\r\nData mining\r\nData cleaning\r\nData analysis\r\nRecognizing patterns and\r\nidentifying trends\r\nReporting\r\nData and system maintenance\r\nIoT analytics pipeline\r\nArchitecture that moves, processes,\r\nstores and analyzes sensor\r\ntelemetry into insights\r\nKey stages\r\nDevice and edge layer: sensors, smart meters;\r\ngateways filter, compress, pre-aggregate\r\nIngestion and message broker: MQTT, Apache\r\nKafka\r\nStream processing: Spark, Flink, serverless;\r\nwindowing, cleaning, anomaly detection\r\nStorage layer: data lakes, time-series DBs\r\n(TimescaleDB, InfluxDB)\r\nServing and visualization: BI tools, alerts, ML\r\nmodels (Grafana, PowerBI)\r\nData-driven decision\r\nmaking\r\n(DDDM)\r\nUses real-time data to replace\r\nguesswork with factual, automated\r\nchoices\r\nCore stages\r\nData collection\r\nProcessing and filtering\r\nAdvanced analysis (descriptive, predictive,\r\nprescriptive)\r\nAction and feedback\r\nBenefits and applications\r\nPredictive maintenance\r\nPrecision farming\r\nSupply chain efficiency\r\nOperational proactivity\r\n4.2 Statistical\r\nAnalysis\r\nand Machine Learning\r\nMachine learning basics\r\nML: subset of AI; computers learn\r\npatterns from data without every\r\nrule written\r\nTraditional programming vs ML\r\nTraditional: rules + data gives answers\r\nML: data + answers gives rules / model\r\nExample: spam detection\r\n(hand-written rules vs learning from\r\nlabelled emails)\r\nBasic process: Data, Training,\r\nLearning patterns, Model, Prediction\r\nWhy we need ML\r\nLarge amount of data\r\nComplex input-output relationship\r\nManual rules impractical\r\nImproves with more data\r\nPredictions and pattern recognition\r\nAI vs ML vs Deep Learning\r\nAI: broad aim of mimicking human intelligence\r\nML: statistical methods that learn from data\r\nDL: ML using multi-layered neural networks\r\nWhy ML now\r\nData explosion\r\nComputational power (GPUs, TPUs, cloud)\r\nFalling storage cost\r\nAutomation demand\r\nApplications: face recognition,\r\nrecommendations, fraud detection,\r\nself-driving, healthcare, voice\r\nassistants, spam detection\r\nThree types of ML\r\nSupervised learning\r\n(with a teacher)\r\nLabelled data; Y = f(X); predicts output for new\r\ndata\r\nCore tasks\r\nRegression: continuous value (stock or housing\r\nprices)\r\nClassification: category (spam vs not spam,\r\nmalignant vs benign)\r\nCommon algorithms\r\nLinear Regression: fits a straight line y = mx + c\r\nLogistic Regression: binary classification, sigmoid (0\r\nto 1)\r\nDecision Trees: split on feature values, flowchart-like\r\nSVM: hyperplane with maximum margin between\r\nclasses\r\nApplications: spam detection, house-price\r\nprediction, disease classification, student result\r\nprediction, image and face recognition\r\nFlow: Labelled data, Training, Model, New data,\r\nPrediction\r\nUnsupervised learning\r\n(without a teacher)\r\nUnlabelled data; finds hidden patterns, groups,\r\nrelationships\r\nCore tasks\r\nClustering: group similar points (customer\r\nsegmentation)\r\nDimensionality reduction: remove redundant\r\nfeatures (PCA)\r\nCommon algorithms\r\nK-Means clustering\r\nSplits data into K clusters around centroids\r\nUses: segmentation, image compression, anomaly\r\ndetection, document clustering, organizing large\r\ndatasets\r\nHierarchical clustering\r\nBuilds a dendrogram; no need to choose number of\r\nclusters\r\nAgglomerative (bottom-up): merge closest clusters\r\nDivisive (top-down): split one big cluster\r\nUses: customer segmentation, genomics, NLP,\r\nrecommendations, outliers\r\nAnomaly detection\r\nFinds rare items that differ from the majority\r\nUses: card fraud, machine monitoring, network\r\nsecurity, healthcare, IoT sensors, login security,\r\nvehicles, e-commerce\r\nTechniques\r\nSupervised: labelled normal/anomalous; decision trees,\r\nSVM, neural networks; needs labels\r\nUnsupervised: clustering, Local Outlier Factor, PCA,\r\nautoencoders; anomalies must differ clearly\r\nSemi-supervised: only normal data labelled;\r\nreconstruction error\r\nExample: customer segmentation into low,\r\nmedium, high spenders (groups found by the\r\nalgorithm)\r\nFlow: Unlabelled data, ML algorithm, Pattern\r\ndiscovery, Groups\r\nReinforcement learning\r\n(trial and error)\r\nAgent interacts with an environment to maximize\r\nlong-term reward\r\nLearns a policy from rewards and penalties\r\nFour components\r\nAgent: learner / decision-maker\r\nEnvironment: everything the agent interacts with\r\nAction: a decision by the agent\r\nReward / penalty: feedback on the action\r\nExample: robot navigation (reward for progress,\r\npenalty for hitting obstacle)\r\nOther examples: game AI, robot control,\r\nautonomous vehicles, resource management\r\nFlow: Agent, Action, Environment, Reward/Penalty,\r\nLearning\r\nComparison\r\nSupervised: labelled data, answers given, predicts\r\noutput (spam detection)\r\nUnsupervised: unlabelled data, no answers, finds\r\ngroups (customer segmentation)\r\nReinforcement: rewards and penalties, no direct\r\nanswers, best actions (game robot)\r\nMachine learning workflow\r\nML pipeline (6 steps)\r\n1. Data collection\r\n2. Data preprocessing: missing values, duplicates,\r\nscaling\r\n3. Feature engineering\r\n4. Model training\r\n5. Evaluation: unseen data, metrics like MSE,\r\nF1-score\r\n6. Deployment: serve via an API\r\nComplete pipeline continues:\r\nMonitoring, then Retraining\r\nExample: IoT predictive\r\nmaintenance\r\nSensors collect temperature, pressure, vibration\r\nPreprocess, then engineer features (average\r\nvibration, temperature change)\r\nTrain on failure patterns, evaluate on test data\r\nDeploy (cloud / edge), predict \"needs\r\nmaintenance\", monitor\r\nPrerequisites and\r\napplications\r\nMath and skills\r\nLinear algebra\r\nCalculus (gradient descent)\r\nProbability and statistics\r\nPython: NumPy, Pandas, Scikit-Learn, Matplotlib\r\nEngineering applications\r\nComputer Science / IT: search, recommendations,\r\ncybersecurity\r\nElectronics and Telecom: signal processing, tower\r\nmaintenance, smart grid\r\nMechanical / Civil: structural health monitoring,\r\nsupply chains\r\n4.3 IoT Analytics\r\nApplications\r\nSmart healthcare\r\nRemote patient monitoring:\r\nwearables track vital signs, alert\r\ncare teams\r\nPredictive diagnostics: early\r\nwarning of chronic illness\r\nAsset and equipment tracking:\r\nventilators, defibrillators\r\nSmart pill dispensers: monitor\r\nadherence, send reminders\r\nSmart agriculture\r\nPrecision farming: soil moisture,\r\nnutrients, temperature\r\nAutomated irrigation: smart valves\r\nuse weather and soil dryness\r\nLivestock monitoring: wearable tags\r\nfor health and location\r\nDrone-based crop scouting: pests,\r\nweeds, plant stress\r\nGreenhouse automation: lighting,\r\nhumidity, ventilation\r\nSmart cities\r\nIntelligent traffic management:\r\nadaptive signals, emergency routes\r\nSmart waste management:\r\nultrasonic bin sensors optimize\r\npickups\r\nAutomated street lighting: dims\r\nwhen empty, brightens on activity\r\nEnvironmental monitoring: air\r\nquality and noise sensors\r\nSmart grid energy allocation: smart\r\nmeters balance loads\r\nIndustrial IoT (IIoT)\r\nPredictive maintenance: acoustic,\r\nvibration, thermal sensors\r\nSupply chain and logistics: asset\r\ntracking, temperature, humidity\r\nSmart factory automation: robotic\r\nlines balance production speed\r\nWorker safety monitoring: gas,\r\nheat, slips and falls\r\nDigital twins: virtual replicas\r\nsimulate and stress-test processes",
+      "width": 5078,
+      "height": 16000,
+      "rects": [
+        {
+          "l": 1.43,
+          "t": 0.27,
+          "w": 35.5,
+          "h": 0.33,
+          "text": "IoT Analytics and Machine Learning: Module 4 concept tree"
+        },
+        {
+          "l": 1.38,
+          "t": 0.72,
+          "w": 19.64,
+          "h": 0.16,
+          "text": "Read left to right: umbrella term, then what sits under it, then the details."
+        },
+        {
+          "l": 2.32,
+          "t": 1.07,
+          "w": 8.96,
+          "h": 0.16,
+          "text": "4.1 Fundamentals of IoT analytics "
+        },
+        {
+          "l": 13.6,
+          "t": 1.07,
+          "w": 11.87,
+          "h": 0.16,
+          "text": "4.2 Statistical analysis and machine learning "
+        },
+        {
+          "l": 27.85,
+          "t": 1.07,
+          "w": 7.7,
+          "h": 0.16,
+          "text": "4.3 IoT analytics applications"
+        },
+        {
+          "l": 1.83,
+          "t": 59.75,
+          "w": 4.02,
+          "h": 0.2,
+          "text": "Module 4"
+        },
+        {
+          "l": 1.83,
+          "t": 60.09,
+          "w": 7.61,
+          "h": 0.25,
+          "text": "IoT Analytics and"
+        },
+        {
+          "l": 1.83,
+          "t": 60.42,
+          "w": 7.86,
+          "h": 0.25,
+          "text": "Machine Learning"
+        },
+        {
+          "l": 12.36,
+          "t": 26.59,
+          "w": 8.01,
+          "h": 0.17,
+          "text": "4.1 Fundamentals of"
+        },
+        {
+          "l": 12.39,
+          "t": 26.88,
+          "w": 4.31,
+          "h": 0.21,
+          "text": "IoT Analytics"
+        },
+        {
+          "l": 23.54,
+          "t": 2.64,
+          "w": 6.84,
+          "h": 0.17,
+          "text": "What is IoT analytics?"
+        },
+        {
+          "l": 34.62,
+          "t": 1.71,
+          "w": 8.71,
+          "h": 0.15,
+          "text": "Collecting, processing and analyzing"
+        },
+        {
+          "l": 34.63,
+          "t": 1.91,
+          "w": 7.53,
+          "h": 0.15,
+          "text": "high-volume, high-velocity data"
+        },
+        {
+          "l": 34.6,
+          "t": 2.11,
+          "w": 6.76,
+          "h": 0.12,
+          "text": "from connected devices and"
+        },
+        {
+          "l": 34.61,
+          "t": 2.34,
+          "w": 1.79,
+          "h": 0.09,
+          "text": "sensors"
+        },
+        {
+          "l": 34.61,
+          "t": 3.3,
+          "w": 5.09,
+          "h": 0.14,
+          "text": "Core process steps"
+        },
+        {
+          "l": 45.95,
+          "t": 2.68,
+          "w": 11.09,
+          "h": 0.13,
+          "text": "Capture and clean: ingest streaming data, remove"
+        },
+        {
+          "l": 45.97,
+          "t": 2.86,
+          "w": 2.87,
+          "h": 0.12,
+          "text": "noise, format"
+        },
+        {
+          "l": 45.93,
+          "t": 3.21,
+          "w": 9.42,
+          "h": 0.13,
+          "text": "Analyze and apply logic: ML and streaming"
+        },
+        {
+          "l": 45.95,
+          "t": 3.4,
+          "w": 9.03,
+          "h": 0.13,
+          "text": "analytics for real-time patterns or history"
+        },
+        {
+          "l": 45.97,
+          "t": 3.75,
+          "w": 9.62,
+          "h": 0.13,
+          "text": "Produce insights: actions, automated alerts,"
+        },
+        {
+          "l": 45.95,
+          "t": 3.94,
+          "w": 4.63,
+          "h": 0.13,
+          "text": "operational decisions"
+        },
+        {
+          "l": 23.54,
+          "t": 6.31,
+          "w": 5.06,
+          "h": 0.14,
+          "text": "Where it is used"
+        },
+        {
+          "l": 34.64,
+          "t": 4.36,
+          "w": 8.64,
+          "h": 0.15,
+          "text": "Manufacturing: optimize production,"
+        },
+        {
+          "l": 34.61,
+          "t": 4.56,
+          "w": 6.21,
+          "h": 0.15,
+          "text": "equipment health, predict"
+        },
+        {
+          "l": 34.63,
+          "t": 4.76,
+          "w": 3.07,
+          "h": 0.12,
+          "text": "maintenance"
+        },
+        {
+          "l": 34.64,
+          "t": 5.13,
+          "w": 6.47,
+          "h": 0.15,
+          "text": "Healthcare: remote patient"
+        },
+        {
+          "l": 34.63,
+          "t": 5.33,
+          "w": 7.1,
+          "h": 0.15,
+          "text": "monitoring, personalized care"
+        },
+        {
+          "l": 34.64,
+          "t": 5.7,
+          "w": 6.26,
+          "h": 0.13,
+          "text": "Retail: customer behavior,"
+        },
+        {
+          "l": 34.63,
+          "t": 5.9,
+          "w": 8.16,
+          "h": 0.15,
+          "text": "inventory, personalized marketing"
+        },
+        {
+          "l": 34.59,
+          "t": 6.27,
+          "w": 6.73,
+          "h": 0.15,
+          "text": "Agriculture: crop conditions,"
+        },
+        {
+          "l": 34.63,
+          "t": 6.48,
+          "w": 3.98,
+          "h": 0.15,
+          "text": "resources, yields"
+        },
+        {
+          "l": 34.62,
+          "t": 6.85,
+          "w": 7.05,
+          "h": 0.15,
+          "text": "Smart cities: planning, traffic,"
+        },
+        {
+          "l": 34.61,
+          "t": 7.05,
+          "w": 4.76,
+          "h": 0.15,
+          "text": "waste, public safety"
+        },
+        {
+          "l": 34.64,
+          "t": 7.42,
+          "w": 7.67,
+          "h": 0.15,
+          "text": "Energy: production, distribution,"
+        },
+        {
+          "l": 34.61,
+          "t": 7.62,
+          "w": 6.45,
+          "h": 0.15,
+          "text": "consumption, less wastage"
+        },
+        {
+          "l": 34.59,
+          "t": 7.99,
+          "w": 8.63,
+          "h": 0.15,
+          "text": "Transportation and logistics: routes,"
+        },
+        {
+          "l": 34.6,
+          "t": 8.19,
+          "w": 6.76,
+          "h": 0.15,
+          "text": "fleets, supply chain visibility"
+        },
+        {
+          "l": 23.54,
+          "t": 10.2,
+          "w": 6.06,
+          "h": 0.17,
+          "text": "Why it is important"
+        },
+        {
+          "l": 34.64,
+          "t": 8.63,
+          "w": 4.6,
+          "h": 0.15,
+          "text": "Practicable insights"
+        },
+        {
+          "l": 34.64,
+          "t": 9.0,
+          "w": 4.62,
+          "h": 0.12,
+          "text": "Real-time decisions"
+        },
+        {
+          "l": 34.64,
+          "t": 9.37,
+          "w": 5.6,
+          "h": 0.12,
+          "text": "Predictive maintenance"
+        },
+        {
+          "l": 34.64,
+          "t": 9.74,
+          "w": 7.52,
+          "h": 0.15,
+          "text": "Enhanced customer experience"
+        },
+        {
+          "l": 34.62,
+          "t": 10.11,
+          "w": 7.58,
+          "h": 0.15,
+          "text": "Security and anomaly detection"
+        },
+        {
+          "l": 34.62,
+          "t": 10.48,
+          "w": 5.81,
+          "h": 0.15,
+          "text": "Scalability and flexibility"
+        },
+        {
+          "l": 34.64,
+          "t": 10.85,
+          "w": 5.45,
+          "h": 0.15,
+          "text": "Regulatory compliance"
+        },
+        {
+          "l": 34.64,
+          "t": 11.22,
+          "w": 5.54,
+          "h": 0.15,
+          "text": "Innovation and product"
+        },
+        {
+          "l": 34.61,
+          "t": 11.42,
+          "w": 3.12,
+          "h": 0.15,
+          "text": "development"
+        },
+        {
+          "l": 34.62,
+          "t": 11.79,
+          "w": 4.36,
+          "h": 0.12,
+          "text": "Cost effectiveness"
+        },
+        {
+          "l": 23.54,
+          "t": 13.98,
+          "w": 8.09,
+          "h": 0.17,
+          "text": "What IoT analytics can do"
+        },
+        {
+          "l": 34.64,
+          "t": 12.23,
+          "w": 7.64,
+          "h": 0.15,
+          "text": "Data processing and integration"
+        },
+        {
+          "l": 34.64,
+          "t": 12.6,
+          "w": 6.3,
+          "h": 0.15,
+          "text": "Real-time decision-making"
+        },
+        {
+          "l": 34.64,
+          "t": 12.97,
+          "w": 4.6,
+          "h": 0.15,
+          "text": "Predictive analytics"
+        },
+        {
+          "l": 34.64,
+          "t": 13.34,
+          "w": 5.76,
+          "h": 0.12,
+          "text": "Functional effectiveness"
+        },
+        {
+          "l": 34.64,
+          "t": 13.71,
+          "w": 8.33,
+          "h": 0.15,
+          "text": "Predictive maintenance (anticipate"
+        },
+        {
+          "l": 34.6,
+          "t": 13.91,
+          "w": 1.91,
+          "h": 0.14,
+          "text": "failures)"
+        },
+        {
+          "l": 34.62,
+          "t": 14.28,
+          "w": 4.13,
+          "h": 0.15,
+          "text": "Cost optimization"
+        },
+        {
+          "l": 34.62,
+          "t": 14.65,
+          "w": 7.58,
+          "h": 0.15,
+          "text": "Security and anomaly detection"
+        },
+        {
+          "l": 34.62,
+          "t": 15.02,
+          "w": 4.06,
+          "h": 0.15,
+          "text": "Customer insight"
+        },
+        {
+          "l": 34.62,
+          "t": 15.39,
+          "w": 6.14,
+          "h": 0.15,
+          "text": "Supply chain optimization"
+        },
+        {
+          "l": 34.64,
+          "t": 15.76,
+          "w": 5.45,
+          "h": 0.15,
+          "text": "Regulatory compliance"
+        },
+        {
+          "l": 23.58,
+          "t": 18.49,
+          "w": 7.35,
+          "h": 0.16,
+          "text": "Use cases (domain: use"
+        },
+        {
+          "l": 23.55,
+          "t": 18.72,
+          "w": 1.6,
+          "h": 0.16,
+          "text": "case)"
+        },
+        {
+          "l": 34.62,
+          "t": 16.2,
+          "w": 8.29,
+          "h": 0.15,
+          "text": "Smart agriculture: monitoring crop"
+        },
+        {
+          "l": 34.61,
+          "t": 16.4,
+          "w": 2.41,
+          "h": 0.12,
+          "text": "conditions"
+        },
+        {
+          "l": 34.64,
+          "t": 16.77,
+          "w": 6.47,
+          "h": 0.15,
+          "text": "Healthcare: remote patient"
+        },
+        {
+          "l": 34.63,
+          "t": 16.97,
+          "w": 2.53,
+          "h": 0.15,
+          "text": "monitoring"
+        },
+        {
+          "l": 34.64,
+          "t": 17.34,
+          "w": 7.3,
+          "h": 0.15,
+          "text": "Manufacturing: quality control,"
+        },
+        {
+          "l": 34.63,
+          "t": 17.54,
+          "w": 5.62,
+          "h": 0.15,
+          "text": "predictive maintenance"
+        },
+        {
+          "l": 34.62,
+          "t": 17.91,
+          "w": 7.91,
+          "h": 0.15,
+          "text": "Smart cities: traffic management"
+        },
+        {
+          "l": 34.64,
+          "t": 18.28,
+          "w": 8.22,
+          "h": 0.15,
+          "text": "Retail: customer behavior analysis"
+        },
+        {
+          "l": 34.64,
+          "t": 18.65,
+          "w": 7.76,
+          "h": 0.15,
+          "text": "Energy management: smart grid"
+        },
+        {
+          "l": 34.61,
+          "t": 18.85,
+          "w": 2.91,
+          "h": 0.15,
+          "text": "optimization"
+        },
+        {
+          "l": 34.62,
+          "t": 19.22,
+          "w": 5.63,
+          "h": 0.15,
+          "text": "Supply chain: inventory"
+        },
+        {
+          "l": 34.63,
+          "t": 19.43,
+          "w": 3.16,
+          "h": 0.14,
+          "text": "management"
+        },
+        {
+          "l": 34.64,
+          "t": 19.79,
+          "w": 7.15,
+          "h": 0.15,
+          "text": "Environmental monitoring: air"
+        },
+        {
+          "l": 34.61,
+          "t": 19.99,
+          "w": 4.96,
+          "h": 0.15,
+          "text": "quality management"
+        },
+        {
+          "l": 34.64,
+          "t": 20.36,
+          "w": 6.78,
+          "h": 0.15,
+          "text": "Building automation: energy"
+        },
+        {
+          "l": 34.61,
+          "t": 20.56,
+          "w": 4.12,
+          "h": 0.15,
+          "text": "efficiency (HVAC)"
+        },
+        {
+          "l": 34.64,
+          "t": 20.93,
+          "w": 6.78,
+          "h": 0.15,
+          "text": "Logistics: fleet management"
+        },
+        {
+          "l": 23.58,
+          "t": 23.13,
+          "w": 5.68,
+          "h": 0.17,
+          "text": "IoT analytics tools"
+        },
+        {
+          "l": 34.64,
+          "t": 21.37,
+          "w": 6.86,
+          "h": 0.15,
+          "text": "Microsoft Azure IoT Analytics"
+        },
+        {
+          "l": 34.59,
+          "t": 21.74,
+          "w": 4.29,
+          "h": 0.15,
+          "text": "AWS IoT Analytics"
+        },
+        {
+          "l": 34.64,
+          "t": 22.11,
+          "w": 5.81,
+          "h": 0.12,
+          "text": "IBM Watson IoT Platform"
+        },
+        {
+          "l": 34.62,
+          "t": 22.48,
+          "w": 8.05,
+          "h": 0.15,
+          "text": "Google Cloud IoT Core / Cloud IoT"
+        },
+        {
+          "l": 34.59,
+          "t": 22.68,
+          "w": 2.15,
+          "h": 0.15,
+          "text": "Analytics"
+        },
+        {
+          "l": 34.59,
+          "t": 23.05,
+          "w": 5.99,
+          "h": 0.15,
+          "text": "ThingSpeak (MathWorks)"
+        },
+        {
+          "l": 34.62,
+          "t": 23.42,
+          "w": 1.15,
+          "h": 0.12,
+          "text": "C3.ai"
+        },
+        {
+          "l": 34.64,
+          "t": 23.79,
+          "w": 7.79,
+          "h": 0.15,
+          "text": "Predix (GE Digital): industrial IoT"
+        },
+        {
+          "l": 34.63,
+          "t": 24.16,
+          "w": 1.76,
+          "h": 0.12,
+          "text": "Ubidots"
+        },
+        {
+          "l": 34.64,
+          "t": 24.53,
+          "w": 1.72,
+          "h": 0.12,
+          "text": "Particle"
+        },
+        {
+          "l": 34.64,
+          "t": 24.9,
+          "w": 7.35,
+          "h": 0.15,
+          "text": "Kaa IoT Platform (open source)"
+        },
+        {
+          "l": 23.58,
+          "t": 27.53,
+          "w": 4.67,
+          "h": 0.17,
+          "text": "Key challenges"
+        },
+        {
+          "l": 34.64,
+          "t": 25.34,
+          "w": 6.62,
+          "h": 0.15,
+          "text": "Data volume and scalability"
+        },
+        {
+          "l": 34.64,
+          "t": 25.71,
+          "w": 7.67,
+          "h": 0.15,
+          "text": "Data quality, integrity and noise"
+        },
+        {
+          "l": 34.64,
+          "t": 26.08,
+          "w": 6.11,
+          "h": 0.15,
+          "text": "Data security and privacy"
+        },
+        {
+          "l": 34.64,
+          "t": 26.45,
+          "w": 6.43,
+          "h": 0.15,
+          "text": "Data storage and retention"
+        },
+        {
+          "l": 34.64,
+          "t": 26.82,
+          "w": 8.62,
+          "h": 0.15,
+          "text": "Interoperability and device diversity"
+        },
+        {
+          "l": 34.64,
+          "t": 27.19,
+          "w": 4.96,
+          "h": 0.15,
+          "text": "Real-time processing"
+        },
+        {
+          "l": 34.64,
+          "t": 27.56,
+          "w": 4.08,
+          "h": 0.15,
+          "text": "Energy efficiency"
+        },
+        {
+          "l": 34.64,
+          "t": 27.93,
+          "w": 6.08,
+          "h": 0.15,
+          "text": "Edge computing (latency,"
+        },
+        {
+          "l": 34.63,
+          "t": 28.13,
+          "w": 5.58,
+          "h": 0.15,
+          "text": "bandwidth, complexity)"
+        },
+        {
+          "l": 34.64,
+          "t": 28.5,
+          "w": 8.01,
+          "h": 0.15,
+          "text": "Data governance and compliance"
+        },
+        {
+          "l": 34.63,
+          "t": 28.7,
+          "w": 3.41,
+          "h": 0.14,
+          "text": "(GDPR, HIPAA)"
+        },
+        {
+          "l": 34.64,
+          "t": 29.07,
+          "w": 7.88,
+          "h": 0.15,
+          "text": "Extracting insights from complex"
+        },
+        {
+          "l": 34.61,
+          "t": 29.27,
+          "w": 1.01,
+          "h": 0.12,
+          "text": "data"
+        },
+        {
+          "l": 34.62,
+          "t": 29.64,
+          "w": 8.17,
+          "h": 0.15,
+          "text": "Scalability bottlenecks: bandwidth"
+        },
+        {
+          "l": 34.63,
+          "t": 29.84,
+          "w": 6.24,
+          "h": 0.15,
+          "text": "limits, congestion, latency"
+        },
+        {
+          "l": 23.53,
+          "t": 36.44,
+          "w": 6.85,
+          "h": 0.17,
+          "text": "Types of IoT analytics"
+        },
+        {
+          "l": 34.63,
+          "t": 31.66,
+          "w": 3.0,
+          "h": 0.15,
+          "text": "Descriptive"
+        },
+        {
+          "l": 45.94,
+          "t": 30.28,
+          "w": 9.2,
+          "h": 0.13,
+          "text": "What is happening now / what happened?"
+        },
+        {
+          "l": 45.96,
+          "t": 30.46,
+          "w": 5.92,
+          "h": 0.11,
+          "text": "Summarizes historical data"
+        },
+        {
+          "l": 45.95,
+          "t": 30.82,
+          "w": 10.27,
+          "h": 0.13,
+          "text": "Outcome: real-time monitoring via dashboards"
+        },
+        {
+          "l": 45.95,
+          "t": 31.69,
+          "w": 4.28,
+          "h": 0.13,
+          "text": "Core components"
+        },
+        {
+          "l": 59.9,
+          "t": 31.17,
+          "w": 11.05,
+          "h": 0.13,
+          "text": "Data aggregation (hourly averages, peaks, clusters)"
+        },
+        {
+          "l": 59.9,
+          "t": 31.52,
+          "w": 8.69,
+          "h": 0.13,
+          "text": "Real-time telemetry (live sensor metrics)"
+        },
+        {
+          "l": 59.86,
+          "t": 31.86,
+          "w": 9.19,
+          "h": 0.13,
+          "text": "Threshold alerts (e.g. temperature > 75\u00b0C)"
+        },
+        {
+          "l": 59.9,
+          "t": 32.21,
+          "w": 9.55,
+          "h": 0.13,
+          "text": "Historical benchmarking (baseline of normal)"
+        },
+        {
+          "l": 45.93,
+          "t": 32.96,
+          "w": 7.21,
+          "h": 0.13,
+          "text": "Traditional vs IoT descriptive"
+        },
+        {
+          "l": 59.86,
+          "t": 32.56,
+          "w": 10.91,
+          "h": 0.12,
+          "text": "Traditional: relational DBs, ERP, CRM; GB-TB batch;"
+        },
+        {
+          "l": 59.88,
+          "t": 32.74,
+          "w": 8.01,
+          "h": 0.13,
+          "text": "daily to monthly reports; static charts"
+        },
+        {
+          "l": 59.9,
+          "t": 33.09,
+          "w": 8.83,
+          "h": 0.13,
+          "text": "IoT: streaming time-series sensors; TB-PB"
+        },
+        {
+          "l": 59.88,
+          "t": 33.26,
+          "w": 9.8,
+          "h": 0.13,
+          "text": "continuous; real-time / sub-second; live maps,"
+        },
+        {
+          "l": 59.88,
+          "t": 33.44,
+          "w": 3.91,
+          "h": 0.13,
+          "text": "gauges, heatmaps"
+        },
+        {
+          "l": 34.63,
+          "t": 34.1,
+          "w": 2.79,
+          "h": 0.15,
+          "text": "Diagnostic"
+        },
+        {
+          "l": 45.94,
+          "t": 33.79,
+          "w": 10.21,
+          "h": 0.13,
+          "text": "Why did it happen? Uses historical data to find"
+        },
+        {
+          "l": 45.95,
+          "t": 34.0,
+          "w": 1.47,
+          "h": 0.08,
+          "text": "causes"
+        },
+        {
+          "l": 45.95,
+          "t": 34.33,
+          "w": 6.5,
+          "h": 0.13,
+          "text": "Outcome: root-cause analysis"
+        },
+        {
+          "l": 34.63,
+          "t": 35.22,
+          "w": 2.67,
+          "h": 0.12,
+          "text": "Predictive"
+        },
+        {
+          "l": 45.94,
+          "t": 34.68,
+          "w": 10.8,
+          "h": 0.13,
+          "text": "What will happen next? Forecasts using statistics"
+        },
+        {
+          "l": 45.95,
+          "t": 34.87,
+          "w": 1.56,
+          "h": 0.11,
+          "text": "and ML"
+        },
+        {
+          "l": 45.95,
+          "t": 35.22,
+          "w": 8.69,
+          "h": 0.13,
+          "text": "Outcome: forecasting and maintenance"
+        },
+        {
+          "l": 45.97,
+          "t": 35.57,
+          "w": 9.65,
+          "h": 0.13,
+          "text": "Models: regression, survival analysis, neural"
+        },
+        {
+          "l": 45.97,
+          "t": 35.76,
+          "w": 8.08,
+          "h": 0.13,
+          "text": "networks; remaining useful life (RUL)"
+        },
+        {
+          "l": 34.63,
+          "t": 36.74,
+          "w": 3.19,
+          "h": 0.15,
+          "text": "Prescriptive"
+        },
+        {
+          "l": 45.94,
+          "t": 36.11,
+          "w": 10.8,
+          "h": 0.13,
+          "text": "What action should we take? Builds on predictive"
+        },
+        {
+          "l": 45.95,
+          "t": 36.3,
+          "w": 1.41,
+          "h": 0.13,
+          "text": "output"
+        },
+        {
+          "l": 45.95,
+          "t": 36.65,
+          "w": 9.91,
+          "h": 0.13,
+          "text": "Outcome: automation (e.g. automatic engine"
+        },
+        {
+          "l": 45.95,
+          "t": 36.83,
+          "w": 1.54,
+          "h": 0.12,
+          "text": "cut-off)"
+        },
+        {
+          "l": 45.97,
+          "t": 37.19,
+          "w": 10.51,
+          "h": 0.13,
+          "text": "Uses optimization algorithms, heuristic engines,"
+        },
+        {
+          "l": 45.97,
+          "t": 37.37,
+          "w": 8.47,
+          "h": 0.13,
+          "text": "business logic; closed-loop automation"
+        },
+        {
+          "l": 34.63,
+          "t": 38.62,
+          "w": 6.85,
+          "h": 0.15,
+          "text": "Predictive vs prescriptive"
+        },
+        {
+          "l": 45.95,
+          "t": 37.72,
+          "w": 11.15,
+          "h": 0.13,
+          "text": "Question: what is likely, and when? vs what should"
+        },
+        {
+          "l": 45.95,
+          "t": 37.91,
+          "w": 5.54,
+          "h": 0.12,
+          "text": "we do, how to automate?"
+        },
+        {
+          "l": 45.97,
+          "t": 38.26,
+          "w": 9.91,
+          "h": 0.13,
+          "text": "Inputs: historical patterns, live sensor drift vs"
+        },
+        {
+          "l": 45.97,
+          "t": 38.45,
+          "w": 8.01,
+          "h": 0.13,
+          "text": "predictive models, constraints, costs"
+        },
+        {
+          "l": 45.93,
+          "t": 38.8,
+          "w": 8.8,
+          "h": 0.13,
+          "text": "Technologies: ML, anomaly detection vs"
+        },
+        {
+          "l": 45.95,
+          "t": 38.98,
+          "w": 8.61,
+          "h": 0.13,
+          "text": "optimization, rule engines, AI actuators"
+        },
+        {
+          "l": 45.95,
+          "t": 39.34,
+          "w": 11.32,
+          "h": 0.13,
+          "text": "Output: risk scores, failure windows vs work orders,"
+        },
+        {
+          "l": 45.95,
+          "t": 39.52,
+          "w": 6.36,
+          "h": 0.13,
+          "text": "commands, optimized routes"
+        },
+        {
+          "l": 34.63,
+          "t": 41.25,
+          "w": 5.93,
+          "h": 0.15,
+          "text": "Real-world deep dives"
+        },
+        {
+          "l": 45.94,
+          "t": 40.22,
+          "w": 3.46,
+          "h": 0.11,
+          "text": "Wind turbines"
+        },
+        {
+          "l": 59.9,
+          "t": 39.87,
+          "w": 10.56,
+          "h": 0.13,
+          "text": "Predictive: 85% chance of bearing failure within 7"
+        },
+        {
+          "l": 59.88,
+          "t": 40.05,
+          "w": 0.96,
+          "h": 0.13,
+          "text": "days"
+        },
+        {
+          "l": 59.9,
+          "t": 40.4,
+          "w": 10.67,
+          "h": 0.13,
+          "text": "Prescriptive: throttle speed 10%, send repair crew"
+        },
+        {
+          "l": 59.87,
+          "t": 40.58,
+          "w": 3.44,
+          "h": 0.13,
+          "text": "with the bearing"
+        },
+        {
+          "l": 45.95,
+          "t": 41.28,
+          "w": 7.25,
+          "h": 0.14,
+          "text": "Cold chain (pharma shipping)"
+        },
+        {
+          "l": 59.9,
+          "t": 40.93,
+          "w": 11.04,
+          "h": 0.13,
+          "text": "Predictive: temperature will breach vaccine limits in"
+        },
+        {
+          "l": 59.89,
+          "t": 41.1,
+          "w": 1.55,
+          "h": 0.1,
+          "text": "3 hours"
+        },
+        {
+          "l": 59.9,
+          "t": 41.45,
+          "w": 10.89,
+          "h": 0.13,
+          "text": "Prescriptive: reroute to closer hub or start auxiliary"
+        },
+        {
+          "l": 59.88,
+          "t": 41.63,
+          "w": 1.47,
+          "h": 0.13,
+          "text": "cooling"
+        },
+        {
+          "l": 45.97,
+          "t": 42.29,
+          "w": 4.24,
+          "h": 0.14,
+          "text": "Injection molding"
+        },
+        {
+          "l": 59.9,
+          "t": 41.98,
+          "w": 10.77,
+          "h": 0.13,
+          "text": "Predictive: products will drift out of tolerance in 50"
+        },
+        {
+          "l": 59.88,
+          "t": 42.16,
+          "w": 1.28,
+          "h": 0.13,
+          "text": "cycles"
+        },
+        {
+          "l": 59.9,
+          "t": 42.51,
+          "w": 10.96,
+          "h": 0.13,
+          "text": "Prescriptive: recalibrate the machine mid-operation"
+        },
+        {
+          "l": 23.58,
+          "t": 44.13,
+          "w": 7.99,
+          "h": 0.17,
+          "text": "Roles of data analysts (7)"
+        },
+        {
+          "l": 34.64,
+          "t": 42.93,
+          "w": 7.91,
+          "h": 0.15,
+          "text": "Determining organizational goals"
+        },
+        {
+          "l": 34.64,
+          "t": 43.3,
+          "w": 2.85,
+          "h": 0.15,
+          "text": "Data mining"
+        },
+        {
+          "l": 34.64,
+          "t": 43.67,
+          "w": 3.24,
+          "h": 0.15,
+          "text": "Data cleaning"
+        },
+        {
+          "l": 34.64,
+          "t": 44.04,
+          "w": 3.17,
+          "h": 0.15,
+          "text": "Data analysis"
+        },
+        {
+          "l": 34.64,
+          "t": 44.41,
+          "w": 6.05,
+          "h": 0.15,
+          "text": "Recognizing patterns and"
+        },
+        {
+          "l": 34.63,
+          "t": 44.61,
+          "w": 4.17,
+          "h": 0.15,
+          "text": "identifying trends"
+        },
+        {
+          "l": 34.64,
+          "t": 44.98,
+          "w": 2.26,
+          "h": 0.15,
+          "text": "Reporting"
+        },
+        {
+          "l": 34.64,
+          "t": 45.35,
+          "w": 7.3,
+          "h": 0.15,
+          "text": "Data and system maintenance"
+        },
+        {
+          "l": 23.58,
+          "t": 46.84,
+          "w": 6.65,
+          "h": 0.17,
+          "text": "IoT analytics pipeline"
+        },
+        {
+          "l": 34.59,
+          "t": 45.79,
+          "w": 8.62,
+          "h": 0.15,
+          "text": "Architecture that moves, processes,"
+        },
+        {
+          "l": 34.61,
+          "t": 45.99,
+          "w": 6.49,
+          "h": 0.15,
+          "text": "stores and analyzes sensor"
+        },
+        {
+          "l": 34.6,
+          "t": 46.19,
+          "w": 5.39,
+          "h": 0.15,
+          "text": "telemetry into insights"
+        },
+        {
+          "l": 34.63,
+          "t": 47.72,
+          "w": 2.9,
+          "h": 0.14,
+          "text": "Key stages"
+        },
+        {
+          "l": 45.97,
+          "t": 46.55,
+          "w": 10.22,
+          "h": 0.13,
+          "text": "Device and edge layer: sensors, smart meters;"
+        },
+        {
+          "l": 45.95,
+          "t": 46.74,
+          "w": 9.06,
+          "h": 0.13,
+          "text": "gateways filter, compress, pre-aggregate"
+        },
+        {
+          "l": 45.97,
+          "t": 47.09,
+          "w": 10.08,
+          "h": 0.13,
+          "text": "Ingestion and message broker: MQTT, Apache"
+        },
+        {
+          "l": 45.97,
+          "t": 47.27,
+          "w": 1.15,
+          "h": 0.11,
+          "text": "Kafka"
+        },
+        {
+          "l": 45.96,
+          "t": 47.63,
+          "w": 9.56,
+          "h": 0.13,
+          "text": "Stream processing: Spark, Flink, serverless;"
+        },
+        {
+          "l": 45.95,
+          "t": 47.81,
+          "w": 8.82,
+          "h": 0.13,
+          "text": "windowing, cleaning, anomaly detection"
+        },
+        {
+          "l": 45.96,
+          "t": 48.17,
+          "w": 9.21,
+          "h": 0.13,
+          "text": "Storage layer: data lakes, time-series DBs"
+        },
+        {
+          "l": 45.97,
+          "t": 48.35,
+          "w": 5.27,
+          "h": 0.12,
+          "text": "(TimescaleDB, InfluxDB)"
+        },
+        {
+          "l": 45.96,
+          "t": 48.7,
+          "w": 9.83,
+          "h": 0.13,
+          "text": "Serving and visualization: BI tools, alerts, ML"
+        },
+        {
+          "l": 45.97,
+          "t": 48.89,
+          "w": 5.82,
+          "h": 0.12,
+          "text": "models (Grafana, PowerBI)"
+        },
+        {
+          "l": 23.58,
+          "t": 50.61,
+          "w": 6.44,
+          "h": 0.14,
+          "text": "Data-driven decision"
+        },
+        {
+          "l": 23.57,
+          "t": 50.85,
+          "w": 2.23,
+          "h": 0.17,
+          "text": "making"
+        },
+        {
+          "l": 23.57,
+          "t": 51.08,
+          "w": 2.12,
+          "h": 0.16,
+          "text": "(DDDM)"
+        },
+        {
+          "l": 34.63,
+          "t": 49.31,
+          "w": 7.2,
+          "h": 0.15,
+          "text": "Uses real-time data to replace"
+        },
+        {
+          "l": 34.61,
+          "t": 49.51,
+          "w": 8.39,
+          "h": 0.15,
+          "text": "guesswork with factual, automated"
+        },
+        {
+          "l": 34.61,
+          "t": 49.71,
+          "w": 1.75,
+          "h": 0.12,
+          "text": "choices"
+        },
+        {
+          "l": 34.61,
+          "t": 50.7,
+          "w": 3.15,
+          "h": 0.15,
+          "text": "Core stages"
+        },
+        {
+          "l": 45.97,
+          "t": 50.08,
+          "w": 3.22,
+          "h": 0.11,
+          "text": "Data collection"
+        },
+        {
+          "l": 45.97,
+          "t": 50.43,
+          "w": 5.09,
+          "h": 0.13,
+          "text": "Processing and filtering"
+        },
+        {
+          "l": 45.93,
+          "t": 50.79,
+          "w": 9.4,
+          "h": 0.13,
+          "text": "Advanced analysis (descriptive, predictive,"
+        },
+        {
+          "l": 45.97,
+          "t": 50.97,
+          "w": 2.7,
+          "h": 0.13,
+          "text": "prescriptive)"
+        },
+        {
+          "l": 45.93,
+          "t": 51.32,
+          "w": 4.5,
+          "h": 0.11,
+          "text": "Action and feedback"
+        },
+        {
+          "l": 34.63,
+          "t": 52.2,
+          "w": 6.81,
+          "h": 0.15,
+          "text": "Benefits and applications"
+        },
+        {
+          "l": 45.97,
+          "t": 51.68,
+          "w": 5.13,
+          "h": 0.11,
+          "text": "Predictive maintenance"
+        },
+        {
+          "l": 45.97,
+          "t": 52.03,
+          "w": 3.75,
+          "h": 0.13,
+          "text": "Precision farming"
+        },
+        {
+          "l": 45.96,
+          "t": 52.38,
+          "w": 5.04,
+          "h": 0.13,
+          "text": "Supply chain efficiency"
+        },
+        {
+          "l": 45.95,
+          "t": 52.74,
+          "w": 5.03,
+          "h": 0.13,
+          "text": "Operational proactivity"
+        },
+        {
+          "l": 12.36,
+          "t": 71.26,
+          "w": 5.34,
+          "h": 0.17,
+          "text": "4.2 Statistical"
+        },
+        {
+          "l": 12.33,
+          "t": 71.55,
+          "w": 3.21,
+          "h": 0.21,
+          "text": "Analysis"
+        },
+        {
+          "l": 12.37,
+          "t": 71.84,
+          "w": 7.56,
+          "h": 0.21,
+          "text": "and Machine Learning"
+        },
+        {
+          "l": 23.58,
+          "t": 57.16,
+          "w": 7.52,
+          "h": 0.17,
+          "text": "Machine learning basics"
+        },
+        {
+          "l": 34.64,
+          "t": 53.38,
+          "w": 7.98,
+          "h": 0.15,
+          "text": "ML: subset of AI; computers learn"
+        },
+        {
+          "l": 34.63,
+          "t": 53.58,
+          "w": 7.93,
+          "h": 0.15,
+          "text": "patterns from data without every"
+        },
+        {
+          "l": 34.63,
+          "t": 53.78,
+          "w": 2.69,
+          "h": 0.12,
+          "text": "rule written"
+        },
+        {
+          "l": 34.59,
+          "t": 54.32,
+          "w": 8.47,
+          "h": 0.15,
+          "text": "Traditional programming vs ML"
+        },
+        {
+          "l": 45.93,
+          "t": 54.15,
+          "w": 8.59,
+          "h": 0.13,
+          "text": "Traditional: rules + data gives answers"
+        },
+        {
+          "l": 45.97,
+          "t": 54.5,
+          "w": 8.59,
+          "h": 0.13,
+          "text": "ML: data + answers gives rules / model"
+        },
+        {
+          "l": 34.64,
+          "t": 54.86,
+          "w": 6.03,
+          "h": 0.15,
+          "text": "Example: spam detection"
+        },
+        {
+          "l": 34.63,
+          "t": 55.06,
+          "w": 8.59,
+          "h": 0.15,
+          "text": "(hand-written rules vs learning from"
+        },
+        {
+          "l": 34.63,
+          "t": 55.26,
+          "w": 3.71,
+          "h": 0.14,
+          "text": "labelled emails)"
+        },
+        {
+          "l": 34.64,
+          "t": 55.63,
+          "w": 7.05,
+          "h": 0.15,
+          "text": "Basic process: Data, Training,"
+        },
+        {
+          "l": 34.64,
+          "t": 55.83,
+          "w": 8.63,
+          "h": 0.15,
+          "text": "Learning patterns, Model, Prediction"
+        },
+        {
+          "l": 34.6,
+          "t": 56.9,
+          "w": 4.54,
+          "h": 0.15,
+          "text": "Why we need ML"
+        },
+        {
+          "l": 45.97,
+          "t": 56.2,
+          "w": 4.69,
+          "h": 0.13,
+          "text": "Large amount of data"
+        },
+        {
+          "l": 45.95,
+          "t": 56.55,
+          "w": 7.49,
+          "h": 0.13,
+          "text": "Complex input-output relationship"
+        },
+        {
+          "l": 45.97,
+          "t": 56.91,
+          "w": 5.32,
+          "h": 0.13,
+          "text": "Manual rules impractical"
+        },
+        {
+          "l": 45.97,
+          "t": 57.26,
+          "w": 5.45,
+          "h": 0.13,
+          "text": "Improves with more data"
+        },
+        {
+          "l": 45.97,
+          "t": 57.61,
+          "w": 7.7,
+          "h": 0.13,
+          "text": "Predictions and pattern recognition"
+        },
+        {
+          "l": 34.59,
+          "t": 58.32,
+          "w": 7.09,
+          "h": 0.15,
+          "text": "AI vs ML vs Deep Learning"
+        },
+        {
+          "l": 45.93,
+          "t": 57.97,
+          "w": 10.26,
+          "h": 0.13,
+          "text": "AI: broad aim of mimicking human intelligence"
+        },
+        {
+          "l": 45.97,
+          "t": 58.32,
+          "w": 9.61,
+          "h": 0.11,
+          "text": "ML: statistical methods that learn from data"
+        },
+        {
+          "l": 45.97,
+          "t": 58.67,
+          "w": 9.52,
+          "h": 0.13,
+          "text": "DL: ML using multi-layered neural networks"
+        },
+        {
+          "l": 34.6,
+          "t": 59.55,
+          "w": 3.38,
+          "h": 0.15,
+          "text": "Why ML now"
+        },
+        {
+          "l": 45.97,
+          "t": 59.03,
+          "w": 3.21,
+          "h": 0.13,
+          "text": "Data explosion"
+        },
+        {
+          "l": 45.95,
+          "t": 59.38,
+          "w": 9.14,
+          "h": 0.13,
+          "text": "Computational power (GPUs, TPUs, cloud)"
+        },
+        {
+          "l": 45.97,
+          "t": 59.73,
+          "w": 4.25,
+          "h": 0.13,
+          "text": "Falling storage cost"
+        },
+        {
+          "l": 45.93,
+          "t": 60.09,
+          "w": 4.46,
+          "h": 0.11,
+          "text": "Automation demand"
+        },
+        {
+          "l": 34.59,
+          "t": 60.45,
+          "w": 7.22,
+          "h": 0.15,
+          "text": "Applications: face recognition,"
+        },
+        {
+          "l": 34.63,
+          "t": 60.65,
+          "w": 8.39,
+          "h": 0.13,
+          "text": "recommendations, fraud detection,"
+        },
+        {
+          "l": 34.61,
+          "t": 60.85,
+          "w": 7.07,
+          "h": 0.15,
+          "text": "self-driving, healthcare, voice"
+        },
+        {
+          "l": 34.62,
+          "t": 61.05,
+          "w": 6.36,
+          "h": 0.15,
+          "text": "assistants, spam detection"
+        },
+        {
+          "l": 23.53,
+          "t": 71.16,
+          "w": 5.67,
+          "h": 0.17,
+          "text": "Three types of ML"
+        },
+        {
+          "l": 34.62,
+          "t": 63.5,
+          "w": 5.35,
+          "h": 0.15,
+          "text": "Supervised learning"
+        },
+        {
+          "l": 34.63,
+          "t": 63.7,
+          "w": 3.74,
+          "h": 0.14,
+          "text": "(with a teacher)"
+        },
+        {
+          "l": 45.97,
+          "t": 61.48,
+          "w": 10.37,
+          "h": 0.13,
+          "text": "Labelled data; Y = f(X); predicts output for new"
+        },
+        {
+          "l": 45.95,
+          "t": 61.67,
+          "w": 0.93,
+          "h": 0.11,
+          "text": "data"
+        },
+        {
+          "l": 45.95,
+          "t": 62.37,
+          "w": 2.57,
+          "h": 0.11,
+          "text": "Core tasks"
+        },
+        {
+          "l": 59.9,
+          "t": 62.02,
+          "w": 10.01,
+          "h": 0.13,
+          "text": "Regression: continuous value (stock or housing"
+        },
+        {
+          "l": 59.89,
+          "t": 62.2,
+          "w": 1.37,
+          "h": 0.13,
+          "text": "prices)"
+        },
+        {
+          "l": 59.88,
+          "t": 62.54,
+          "w": 9.26,
+          "h": 0.13,
+          "text": "Classification: category (spam vs not spam,"
+        },
+        {
+          "l": 59.89,
+          "t": 62.72,
+          "w": 4.45,
+          "h": 0.13,
+          "text": "malignant vs benign)"
+        },
+        {
+          "l": 45.95,
+          "t": 63.73,
+          "w": 4.94,
+          "h": 0.14,
+          "text": "Common algorithms"
+        },
+        {
+          "l": 59.9,
+          "t": 63.07,
+          "w": 10.32,
+          "h": 0.13,
+          "text": "Linear Regression: fits a straight line y = mx + c"
+        },
+        {
+          "l": 59.9,
+          "t": 63.42,
+          "w": 11.08,
+          "h": 0.13,
+          "text": "Logistic Regression: binary classification, sigmoid (0"
+        },
+        {
+          "l": 59.87,
+          "t": 63.6,
+          "w": 0.95,
+          "h": 0.12,
+          "text": "to 1)"
+        },
+        {
+          "l": 59.9,
+          "t": 63.94,
+          "w": 11.26,
+          "h": 0.13,
+          "text": "Decision Trees: split on feature values, flowchart-like"
+        },
+        {
+          "l": 59.88,
+          "t": 64.29,
+          "w": 10.5,
+          "h": 0.13,
+          "text": "SVM: hyperplane with maximum margin between"
+        },
+        {
+          "l": 59.88,
+          "t": 64.47,
+          "w": 1.5,
+          "h": 0.1,
+          "text": "classes"
+        },
+        {
+          "l": 45.93,
+          "t": 64.82,
+          "w": 9.22,
+          "h": 0.13,
+          "text": "Applications: spam detection, house-price"
+        },
+        {
+          "l": 45.97,
+          "t": 65.0,
+          "w": 10.44,
+          "h": 0.13,
+          "text": "prediction, disease classification, student result"
+        },
+        {
+          "l": 45.97,
+          "t": 65.19,
+          "w": 8.45,
+          "h": 0.13,
+          "text": "prediction, image and face recognition"
+        },
+        {
+          "l": 45.97,
+          "t": 65.54,
+          "w": 10.37,
+          "h": 0.13,
+          "text": "Flow: Labelled data, Training, Model, New data,"
+        },
+        {
+          "l": 45.97,
+          "t": 65.73,
+          "w": 2.12,
+          "h": 0.11,
+          "text": "Prediction"
+        },
+        {
+          "l": 34.63,
+          "t": 69.87,
+          "w": 6.01,
+          "h": 0.15,
+          "text": "Unsupervised learning"
+        },
+        {
+          "l": 34.63,
+          "t": 70.07,
+          "w": 4.53,
+          "h": 0.14,
+          "text": "(without a teacher)"
+        },
+        {
+          "l": 45.97,
+          "t": 66.08,
+          "w": 10.3,
+          "h": 0.13,
+          "text": "Unlabelled data; finds hidden patterns, groups,"
+        },
+        {
+          "l": 45.97,
+          "t": 66.26,
+          "w": 2.76,
+          "h": 0.13,
+          "text": "relationships"
+        },
+        {
+          "l": 45.95,
+          "t": 66.97,
+          "w": 2.57,
+          "h": 0.11,
+          "text": "Core tasks"
+        },
+        {
+          "l": 59.88,
+          "t": 66.62,
+          "w": 8.98,
+          "h": 0.13,
+          "text": "Clustering: group similar points (customer"
+        },
+        {
+          "l": 59.88,
+          "t": 66.79,
+          "w": 3.05,
+          "h": 0.13,
+          "text": "segmentation)"
+        },
+        {
+          "l": 59.9,
+          "t": 67.14,
+          "w": 9.55,
+          "h": 0.13,
+          "text": "Dimensionality reduction: remove redundant"
+        },
+        {
+          "l": 59.87,
+          "t": 67.32,
+          "w": 3.04,
+          "h": 0.12,
+          "text": "features (PCA)"
+        },
+        {
+          "l": 45.95,
+          "t": 69.57,
+          "w": 4.94,
+          "h": 0.14,
+          "text": "Common algorithms"
+        },
+        {
+          "l": 59.9,
+          "t": 67.92,
+          "w": 4.55,
+          "h": 0.13,
+          "text": "K-Means clustering"
+        },
+        {
+          "l": 73.69,
+          "t": 67.67,
+          "w": 8.85,
+          "h": 0.13,
+          "text": "Splits data into K clusters around centroids"
+        },
+        {
+          "l": 73.7,
+          "t": 68.01,
+          "w": 10.41,
+          "h": 0.13,
+          "text": "Uses: segmentation, image compression, anomaly"
+        },
+        {
+          "l": 73.69,
+          "t": 68.18,
+          "w": 10.03,
+          "h": 0.13,
+          "text": "detection, document clustering, organizing large"
+        },
+        {
+          "l": 73.69,
+          "t": 68.36,
+          "w": 1.73,
+          "h": 0.1,
+          "text": "datasets"
+        },
+        {
+          "l": 59.9,
+          "t": 69.38,
+          "w": 5.37,
+          "h": 0.13,
+          "text": "Hierarchical clustering"
+        },
+        {
+          "l": 73.7,
+          "t": 68.7,
+          "w": 10.64,
+          "h": 0.13,
+          "text": "Builds a dendrogram; no need to choose number of"
+        },
+        {
+          "l": 73.69,
+          "t": 68.87,
+          "w": 1.58,
+          "h": 0.1,
+          "text": "clusters"
+        },
+        {
+          "l": 73.67,
+          "t": 69.21,
+          "w": 10.55,
+          "h": 0.13,
+          "text": "Agglomerative (bottom-up): merge closest clusters"
+        },
+        {
+          "l": 73.7,
+          "t": 69.56,
+          "w": 8.31,
+          "h": 0.13,
+          "text": "Divisive (top-down): split one big cluster"
+        },
+        {
+          "l": 73.7,
+          "t": 69.9,
+          "w": 9.54,
+          "h": 0.13,
+          "text": "Uses: customer segmentation, genomics, NLP,"
+        },
+        {
+          "l": 73.7,
+          "t": 70.07,
+          "w": 5.49,
+          "h": 0.11,
+          "text": "recommendations, outliers"
+        },
+        {
+          "l": 59.86,
+          "t": 71.22,
+          "w": 4.48,
+          "h": 0.13,
+          "text": "Anomaly detection"
+        },
+        {
+          "l": 73.7,
+          "t": 70.41,
+          "w": 9.24,
+          "h": 0.13,
+          "text": "Finds rare items that differ from the majority"
+        },
+        {
+          "l": 73.7,
+          "t": 70.76,
+          "w": 9.71,
+          "h": 0.13,
+          "text": "Uses: card fraud, machine monitoring, network"
+        },
+        {
+          "l": 73.69,
+          "t": 70.93,
+          "w": 9.83,
+          "h": 0.13,
+          "text": "security, healthcare, IoT sensors, login security,"
+        },
+        {
+          "l": 73.68,
+          "t": 71.1,
+          "w": 4.5,
+          "h": 0.11,
+          "text": "vehicles, e-commerce"
+        },
+        {
+          "l": 73.67,
+          "t": 72.03,
+          "w": 2.63,
+          "h": 0.13,
+          "text": "Techniques"
+        },
+        {
+          "l": 86.92,
+          "t": 71.44,
+          "w": 11.03,
+          "h": 0.12,
+          "text": "Supervised: labelled normal/anomalous; decision trees,"
+        },
+        {
+          "l": 86.92,
+          "t": 71.61,
+          "w": 7.07,
+          "h": 0.11,
+          "text": "SVM, neural networks; needs labels"
+        },
+        {
+          "l": 86.93,
+          "t": 71.95,
+          "w": 10.22,
+          "h": 0.12,
+          "text": "Unsupervised: clustering, Local Outlier Factor, PCA,"
+        },
+        {
+          "l": 86.92,
+          "t": 72.11,
+          "w": 8.78,
+          "h": 0.12,
+          "text": "autoencoders; anomalies must differ clearly"
+        },
+        {
+          "l": 86.92,
+          "t": 72.45,
+          "w": 8.75,
+          "h": 0.12,
+          "text": "Semi-supervised: only normal data labelled;"
+        },
+        {
+          "l": 86.93,
+          "t": 72.62,
+          "w": 3.97,
+          "h": 0.1,
+          "text": "reconstruction error"
+        },
+        {
+          "l": 45.97,
+          "t": 72.96,
+          "w": 9.36,
+          "h": 0.13,
+          "text": "Example: customer segmentation into low,"
+        },
+        {
+          "l": 45.97,
+          "t": 73.14,
+          "w": 9.9,
+          "h": 0.13,
+          "text": "medium, high spenders (groups found by the"
+        },
+        {
+          "l": 45.95,
+          "t": 73.33,
+          "w": 2.23,
+          "h": 0.13,
+          "text": "algorithm)"
+        },
+        {
+          "l": 45.97,
+          "t": 73.68,
+          "w": 9.72,
+          "h": 0.13,
+          "text": "Flow: Unlabelled data, ML algorithm, Pattern"
+        },
+        {
+          "l": 45.95,
+          "t": 73.86,
+          "w": 3.92,
+          "h": 0.13,
+          "text": "discovery, Groups"
+        },
+        {
+          "l": 34.63,
+          "t": 75.88,
+          "w": 6.3,
+          "h": 0.15,
+          "text": "Reinforcement learning"
+        },
+        {
+          "l": 34.63,
+          "t": 76.08,
+          "w": 3.62,
+          "h": 0.14,
+          "text": "(trial and error)"
+        },
+        {
+          "l": 45.93,
+          "t": 74.22,
+          "w": 10.9,
+          "h": 0.13,
+          "text": "Agent interacts with an environment to maximize"
+        },
+        {
+          "l": 45.97,
+          "t": 74.4,
+          "w": 3.76,
+          "h": 0.13,
+          "text": "long-term reward"
+        },
+        {
+          "l": 45.97,
+          "t": 74.75,
+          "w": 9.44,
+          "h": 0.13,
+          "text": "Learns a policy from rewards and penalties"
+        },
+        {
+          "l": 45.97,
+          "t": 75.63,
+          "w": 4.25,
+          "h": 0.13,
+          "text": "Four components"
+        },
+        {
+          "l": 59.86,
+          "t": 75.11,
+          "w": 6.74,
+          "h": 0.13,
+          "text": "Agent: learner / decision-maker"
+        },
+        {
+          "l": 59.9,
+          "t": 75.45,
+          "w": 10.48,
+          "h": 0.13,
+          "text": "Environment: everything the agent interacts with"
+        },
+        {
+          "l": 59.86,
+          "t": 75.8,
+          "w": 6.62,
+          "h": 0.13,
+          "text": "Action: a decision by the agent"
+        },
+        {
+          "l": 59.9,
+          "t": 76.15,
+          "w": 8.73,
+          "h": 0.13,
+          "text": "Reward / penalty: feedback on the action"
+        },
+        {
+          "l": 45.97,
+          "t": 76.5,
+          "w": 10.52,
+          "h": 0.13,
+          "text": "Example: robot navigation (reward for progress,"
+        },
+        {
+          "l": 45.97,
+          "t": 76.68,
+          "w": 6.04,
+          "h": 0.13,
+          "text": "penalty for hitting obstacle)"
+        },
+        {
+          "l": 45.95,
+          "t": 77.04,
+          "w": 8.81,
+          "h": 0.13,
+          "text": "Other examples: game AI, robot control,"
+        },
+        {
+          "l": 45.95,
+          "t": 77.22,
+          "w": 9.92,
+          "h": 0.13,
+          "text": "autonomous vehicles, resource management"
+        },
+        {
+          "l": 45.97,
+          "t": 77.57,
+          "w": 11.13,
+          "h": 0.13,
+          "text": "Flow: Agent, Action, Environment, Reward/Penalty,"
+        },
+        {
+          "l": 45.97,
+          "t": 77.76,
+          "w": 1.84,
+          "h": 0.13,
+          "text": "Learning"
+        },
+        {
+          "l": 34.61,
+          "t": 78.74,
+          "w": 3.14,
+          "h": 0.15,
+          "text": "Comparison"
+        },
+        {
+          "l": 45.96,
+          "t": 78.11,
+          "w": 11.04,
+          "h": 0.13,
+          "text": "Supervised: labelled data, answers given, predicts"
+        },
+        {
+          "l": 45.95,
+          "t": 78.3,
+          "w": 5.29,
+          "h": 0.13,
+          "text": "output (spam detection)"
+        },
+        {
+          "l": 45.97,
+          "t": 78.65,
+          "w": 10.76,
+          "h": 0.13,
+          "text": "Unsupervised: unlabelled data, no answers, finds"
+        },
+        {
+          "l": 45.95,
+          "t": 78.83,
+          "w": 7.18,
+          "h": 0.13,
+          "text": "groups (customer segmentation)"
+        },
+        {
+          "l": 45.97,
+          "t": 79.19,
+          "w": 10.59,
+          "h": 0.13,
+          "text": "Reinforcement: rewards and penalties, no direct"
+        },
+        {
+          "l": 45.95,
+          "t": 79.37,
+          "w": 7.74,
+          "h": 0.13,
+          "text": "answers, best actions (game robot)"
+        },
+        {
+          "l": 23.58,
+          "t": 82.17,
+          "w": 8.45,
+          "h": 0.17,
+          "text": "Machine learning workflow"
+        },
+        {
+          "l": 34.63,
+          "t": 80.86,
+          "w": 5.61,
+          "h": 0.15,
+          "text": "ML pipeline (6 steps)"
+        },
+        {
+          "l": 45.98,
+          "t": 79.79,
+          "w": 3.77,
+          "h": 0.11,
+          "text": "1. Data collection"
+        },
+        {
+          "l": 45.96,
+          "t": 80.15,
+          "w": 11.0,
+          "h": 0.13,
+          "text": "2. Data preprocessing: missing values, duplicates,"
+        },
+        {
+          "l": 45.95,
+          "t": 80.33,
+          "w": 1.48,
+          "h": 0.13,
+          "text": "scaling"
+        },
+        {
+          "l": 45.96,
+          "t": 80.68,
+          "w": 4.95,
+          "h": 0.13,
+          "text": "3. Feature engineering"
+        },
+        {
+          "l": 45.95,
+          "t": 81.04,
+          "w": 3.66,
+          "h": 0.13,
+          "text": "4. Model training"
+        },
+        {
+          "l": 45.96,
+          "t": 81.39,
+          "w": 9.86,
+          "h": 0.12,
+          "text": "5. Evaluation: unseen data, metrics like MSE,"
+        },
+        {
+          "l": 45.97,
+          "t": 81.58,
+          "w": 1.81,
+          "h": 0.1,
+          "text": "F1-score"
+        },
+        {
+          "l": 45.96,
+          "t": 81.93,
+          "w": 6.98,
+          "h": 0.13,
+          "text": "6. Deployment: serve via an API"
+        },
+        {
+          "l": 34.62,
+          "t": 82.28,
+          "w": 6.93,
+          "h": 0.15,
+          "text": "Complete pipeline continues:"
+        },
+        {
+          "l": 34.64,
+          "t": 82.48,
+          "w": 6.5,
+          "h": 0.15,
+          "text": "Monitoring, then Retraining"
+        },
+        {
+          "l": 34.63,
+          "t": 83.41,
+          "w": 6.31,
+          "h": 0.15,
+          "text": "Example: IoT predictive"
+        },
+        {
+          "l": 34.63,
+          "t": 83.62,
+          "w": 3.43,
+          "h": 0.12,
+          "text": "maintenance"
+        },
+        {
+          "l": 45.96,
+          "t": 82.85,
+          "w": 10.58,
+          "h": 0.13,
+          "text": "Sensors collect temperature, pressure, vibration"
+        },
+        {
+          "l": 45.97,
+          "t": 83.2,
+          "w": 9.79,
+          "h": 0.13,
+          "text": "Preprocess, then engineer features (average"
+        },
+        {
+          "l": 45.94,
+          "t": 83.39,
+          "w": 6.88,
+          "h": 0.13,
+          "text": "vibration, temperature change)"
+        },
+        {
+          "l": 45.93,
+          "t": 83.74,
+          "w": 10.28,
+          "h": 0.13,
+          "text": "Train on failure patterns, evaluate on test data"
+        },
+        {
+          "l": 45.97,
+          "t": 84.1,
+          "w": 8.16,
+          "h": 0.13,
+          "text": "Deploy (cloud / edge), predict \"needs"
+        },
+        {
+          "l": 45.97,
+          "t": 84.28,
+          "w": 5.04,
+          "h": 0.12,
+          "text": "maintenance\", monitor"
+        },
+        {
+          "l": 23.58,
+          "t": 85.86,
+          "w": 5.49,
+          "h": 0.17,
+          "text": "Prerequisites and"
+        },
+        {
+          "l": 23.55,
+          "t": 86.09,
+          "w": 3.79,
+          "h": 0.17,
+          "text": "applications"
+        },
+        {
+          "l": 34.63,
+          "t": 85.23,
+          "w": 4.03,
+          "h": 0.12,
+          "text": "Math and skills"
+        },
+        {
+          "l": 45.97,
+          "t": 84.7,
+          "w": 3.09,
+          "h": 0.13,
+          "text": "Linear algebra"
+        },
+        {
+          "l": 45.95,
+          "t": 85.05,
+          "w": 6.0,
+          "h": 0.13,
+          "text": "Calculus (gradient descent)"
+        },
+        {
+          "l": 45.97,
+          "t": 85.41,
+          "w": 5.34,
+          "h": 0.13,
+          "text": "Probability and statistics"
+        },
+        {
+          "l": 45.97,
+          "t": 85.76,
+          "w": 10.51,
+          "h": 0.13,
+          "text": "Python: NumPy, Pandas, Scikit-Learn, Matplotlib"
+        },
+        {
+          "l": 34.63,
+          "t": 86.74,
+          "w": 6.65,
+          "h": 0.15,
+          "text": "Engineering applications"
+        },
+        {
+          "l": 45.95,
+          "t": 86.11,
+          "w": 10.94,
+          "h": 0.13,
+          "text": "Computer Science / IT: search, recommendations,"
+        },
+        {
+          "l": 45.95,
+          "t": 86.3,
+          "w": 2.95,
+          "h": 0.13,
+          "text": "cybersecurity"
+        },
+        {
+          "l": 45.97,
+          "t": 86.65,
+          "w": 10.97,
+          "h": 0.13,
+          "text": "Electronics and Telecom: signal processing, tower"
+        },
+        {
+          "l": 45.97,
+          "t": 86.84,
+          "w": 5.36,
+          "h": 0.13,
+          "text": "maintenance, smart grid"
+        },
+        {
+          "l": 45.97,
+          "t": 87.19,
+          "w": 10.36,
+          "h": 0.13,
+          "text": "Mechanical / Civil: structural health monitoring,"
+        },
+        {
+          "l": 45.95,
+          "t": 87.37,
+          "w": 2.96,
+          "h": 0.13,
+          "text": "supply chains"
+        },
+        {
+          "l": 12.36,
+          "t": 93.32,
+          "w": 6.42,
+          "h": 0.21,
+          "text": "4.3 IoT Analytics"
+        },
+        {
+          "l": 12.33,
+          "t": 93.61,
+          "w": 4.19,
+          "h": 0.21,
+          "text": "Applications"
+        },
+        {
+          "l": 23.57,
+          "t": 89.12,
+          "w": 5.41,
+          "h": 0.14,
+          "text": "Smart healthcare"
+        },
+        {
+          "l": 34.64,
+          "t": 88.02,
+          "w": 6.55,
+          "h": 0.15,
+          "text": "Remote patient monitoring:"
+        },
+        {
+          "l": 34.61,
+          "t": 88.22,
+          "w": 7.78,
+          "h": 0.15,
+          "text": "wearables track vital signs, alert"
+        },
+        {
+          "l": 34.61,
+          "t": 88.43,
+          "w": 2.65,
+          "h": 0.11,
+          "text": "care teams"
+        },
+        {
+          "l": 34.64,
+          "t": 88.79,
+          "w": 6.7,
+          "h": 0.15,
+          "text": "Predictive diagnostics: early"
+        },
+        {
+          "l": 34.61,
+          "t": 88.99,
+          "w": 6.06,
+          "h": 0.15,
+          "text": "warning of chronic illness"
+        },
+        {
+          "l": 34.59,
+          "t": 89.36,
+          "w": 7.32,
+          "h": 0.15,
+          "text": "Asset and equipment tracking:"
+        },
+        {
+          "l": 34.6,
+          "t": 89.56,
+          "w": 5.85,
+          "h": 0.13,
+          "text": "ventilators, defibrillators"
+        },
+        {
+          "l": 34.62,
+          "t": 89.93,
+          "w": 7.19,
+          "h": 0.15,
+          "text": "Smart pill dispensers: monitor"
+        },
+        {
+          "l": 34.62,
+          "t": 90.13,
+          "w": 6.55,
+          "h": 0.13,
+          "text": "adherence, send reminders"
+        },
+        {
+          "l": 23.57,
+          "t": 91.8,
+          "w": 5.52,
+          "h": 0.17,
+          "text": "Smart agriculture"
+        },
+        {
+          "l": 34.64,
+          "t": 90.57,
+          "w": 7.64,
+          "h": 0.15,
+          "text": "Precision farming: soil moisture,"
+        },
+        {
+          "l": 34.63,
+          "t": 90.77,
+          "w": 5.42,
+          "h": 0.15,
+          "text": "nutrients, temperature"
+        },
+        {
+          "l": 34.59,
+          "t": 91.14,
+          "w": 8.36,
+          "h": 0.15,
+          "text": "Automated irrigation: smart valves"
+        },
+        {
+          "l": 34.63,
+          "t": 91.34,
+          "w": 6.95,
+          "h": 0.15,
+          "text": "use weather and soil dryness"
+        },
+        {
+          "l": 34.64,
+          "t": 91.71,
+          "w": 8.65,
+          "h": 0.15,
+          "text": "Livestock monitoring: wearable tags"
+        },
+        {
+          "l": 34.6,
+          "t": 91.91,
+          "w": 5.38,
+          "h": 0.12,
+          "text": "for health and location"
+        },
+        {
+          "l": 34.64,
+          "t": 92.28,
+          "w": 8.14,
+          "h": 0.15,
+          "text": "Drone-based crop scouting: pests,"
+        },
+        {
+          "l": 34.61,
+          "t": 92.48,
+          "w": 4.6,
+          "h": 0.15,
+          "text": "weeds, plant stress"
+        },
+        {
+          "l": 34.62,
+          "t": 92.86,
+          "w": 8.01,
+          "h": 0.15,
+          "text": "Greenhouse automation: lighting,"
+        },
+        {
+          "l": 34.63,
+          "t": 93.06,
+          "w": 4.88,
+          "h": 0.15,
+          "text": "humidity, ventilation"
+        },
+        {
+          "l": 23.57,
+          "t": 94.83,
+          "w": 3.73,
+          "h": 0.14,
+          "text": "Smart cities"
+        },
+        {
+          "l": 34.64,
+          "t": 93.49,
+          "w": 7.4,
+          "h": 0.15,
+          "text": "Intelligent traffic management:"
+        },
+        {
+          "l": 34.62,
+          "t": 93.7,
+          "w": 8.55,
+          "h": 0.15,
+          "text": "adaptive signals, emergency routes"
+        },
+        {
+          "l": 34.62,
+          "t": 94.07,
+          "w": 6.46,
+          "h": 0.14,
+          "text": "Smart waste management:"
+        },
+        {
+          "l": 34.63,
+          "t": 94.27,
+          "w": 7.39,
+          "h": 0.15,
+          "text": "ultrasonic bin sensors optimize"
+        },
+        {
+          "l": 34.63,
+          "t": 94.47,
+          "w": 1.77,
+          "h": 0.15,
+          "text": "pickups"
+        },
+        {
+          "l": 34.59,
+          "t": 94.84,
+          "w": 7.62,
+          "h": 0.15,
+          "text": "Automated street lighting: dims"
+        },
+        {
+          "l": 34.61,
+          "t": 95.04,
+          "w": 8.2,
+          "h": 0.15,
+          "text": "when empty, brightens on activity"
+        },
+        {
+          "l": 34.64,
+          "t": 95.41,
+          "w": 7.15,
+          "h": 0.15,
+          "text": "Environmental monitoring: air"
+        },
+        {
+          "l": 34.61,
+          "t": 95.61,
+          "w": 6.06,
+          "h": 0.15,
+          "text": "quality and noise sensors"
+        },
+        {
+          "l": 34.62,
+          "t": 95.98,
+          "w": 8.52,
+          "h": 0.15,
+          "text": "Smart grid energy allocation: smart"
+        },
+        {
+          "l": 34.63,
+          "t": 96.18,
+          "w": 5.09,
+          "h": 0.12,
+          "text": "meters balance loads"
+        },
+        {
+          "l": 23.58,
+          "t": 97.85,
+          "w": 6.0,
+          "h": 0.16,
+          "text": "Industrial IoT (IIoT)"
+        },
+        {
+          "l": 34.64,
+          "t": 96.62,
+          "w": 8.03,
+          "h": 0.13,
+          "text": "Predictive maintenance: acoustic,"
+        },
+        {
+          "l": 34.6,
+          "t": 96.82,
+          "w": 6.26,
+          "h": 0.13,
+          "text": "vibration, thermal sensors"
+        },
+        {
+          "l": 34.62,
+          "t": 97.19,
+          "w": 7.78,
+          "h": 0.15,
+          "text": "Supply chain and logistics: asset"
+        },
+        {
+          "l": 34.6,
+          "t": 97.39,
+          "w": 7.68,
+          "h": 0.15,
+          "text": "tracking, temperature, humidity"
+        },
+        {
+          "l": 34.62,
+          "t": 97.76,
+          "w": 8.12,
+          "h": 0.15,
+          "text": "Smart factory automation: robotic"
+        },
+        {
+          "l": 34.63,
+          "t": 97.96,
+          "w": 7.4,
+          "h": 0.15,
+          "text": "lines balance production speed"
+        },
+        {
+          "l": 34.6,
+          "t": 98.33,
+          "w": 7.38,
+          "h": 0.15,
+          "text": "Worker safety monitoring: gas,"
+        },
+        {
+          "l": 34.63,
+          "t": 98.53,
+          "w": 4.57,
+          "h": 0.15,
+          "text": "heat, slips and falls"
+        },
+        {
+          "l": 34.64,
+          "t": 98.9,
+          "w": 6.77,
+          "h": 0.15,
+          "text": "Digital twins: virtual replicas"
+        },
+        {
+          "l": 34.61,
+          "t": 99.1,
+          "w": 8.29,
+          "h": 0.15,
+          "text": "simulate and stress-test processes"
+        }
+      ]
+    }
+  ]
 }

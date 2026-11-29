@@ -120,6 +120,12 @@ def convert_pdf_to_slides(pdf_path, output_dir, force=False):
         try:
             pil_img = page.render(scale=2.0).to_pil()
             w, h = pil_img.size
+            # WebP hard limit is 16,383 pixels in width and height
+            if max(w, h) > 16000:
+                scale = 16000 / max(w, h)
+                w, h = int(w * scale), int(h * scale)
+                pil_img = pil_img.resize((w, h), Image.Resampling.LANCZOS)
+
             if h > 0:
                 avg_aspect = round(w / h, 2)
             
